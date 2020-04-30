@@ -32,6 +32,11 @@ HTR + full text indexing
 ## Recipe #2
 
 # Computer vision
-## [Recipe #1](https://github.com/altomator/Introduction-to-deep-learning): heritage images genres classification
-## Recipe #2
+- images classification, object detection + information retrieval (CBIR)
+- image similarity + information retrieval
+- video indexing + information retrieval
+- audio transcription + information retrieval
+
+## Recipe #1 
+## Recipe #2 
 ...
