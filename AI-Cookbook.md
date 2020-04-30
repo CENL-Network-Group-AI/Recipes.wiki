@@ -2,7 +2,7 @@
 
 A recipe may look like this example: https://github.com/altomator/Introduction-to-deep-learning
 
-New recipes are added thanks to the[recipe template](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Recipe-template).
+New recipes are added thanks to the [recipe template](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Recipe-template).
 
 # Natural Language processing (NLP)  
 - named entity extraction & linking + information retrieval
@@ -32,6 +32,6 @@ HTR + full text indexing
 ## Recipe #2
 
 # Computer vision
-## Recipe #1
+## [Recipe #1](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Recipe-template): heritage images genres classification
 ## Recipe #2
 ...
