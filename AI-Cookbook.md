@@ -2,7 +2,7 @@
 
 A recipe may look like this example: https://github.com/altomator/Introduction-to-deep-learning
 
-New recipes are added thanks to the Recipe template.
+New recipes are added thanks to the[recipe template](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Recipe-template).
 
 # Natural Language processing (NLP)  
 - named entity extraction & linking + information retrieval
