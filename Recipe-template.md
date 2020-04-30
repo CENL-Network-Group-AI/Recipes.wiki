@@ -6,23 +6,29 @@ Copy/paste a status after the title:
 
 *Sub-title* (optional)
 
-Brief presentation of the recipe. The library use case
+Short presentation of the recipe. What is the library use case for this recipe?
 
 ## Goals
 
-What we're going to learn with this recipe
+What we're going to learn with this recipe and how
 
 ## Educational resources
-
 The material needed to realize the recipe.
 
-### Sub-section
+### Introduction to the core technology used
 
-### Sub-section
+### Implementation notes
+- resources and skills needed
+- prose description
+- the technical information needed to complete a sub-task of the recipe, or the whole recipe (Jupyter notebooks, detailed Git readme...)
+- training datasets used
+...
 
 ## Other resources 
 
-Other resources related to the recipe:
-- papers
-- MOOC
+Other resources related to this recipe:
+- Scientific material: white papers, papers, conference presentation, etc.
+- Technical material: user guide for the tools, language, scripts, formats used...
+- Training/learning material: blogs, MOOC, books, tutorial...
+
 ...
