@@ -2,7 +2,9 @@
 
 Recipes may look like this example: https://github.com/altomator/Introduction-to-deep-learning
 
-# Text 
+# Print
+
+# Manuscript 
 
 # Image
 
