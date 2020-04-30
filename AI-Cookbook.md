@@ -2,15 +2,18 @@
 
 A recipe may look like this example: https://github.com/altomator/Introduction-to-deep-learning
 
-# Natural Language processing (NLP).  
+# Natural Language processing (NLP)  
 - named entity extraction & linking + information retrieval
 - topic modeling +  information retrieval
 - text classification + Dewey subject indexing for cataloguing
 - computational semantics + text similarity (search)
+- language models
 ...
 
 ## Recipe #1
-## Recipe #2
+## Recipe #3
+
+
 
 # Handwritten text recognition (HTR) 
 HTR + full text indexing
