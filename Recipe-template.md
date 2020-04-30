@@ -1,4 +1,4 @@
-# Recipe Title ![Statut](https://img.shields.io/badge/-ongoing-yellow)
+# Recipe Title ![Statut](https://img.shields.io/badge/-on_going-yellow)
 Copy/paste a status after the title:
 - ![Statut](https://img.shields.io/badge/-on_going-yellow)
 - ![Statut](https://img.shields.io/badge/-to_be_validated-blue)
