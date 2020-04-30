@@ -1,18 +1,32 @@
 **This page will list the recipes**
 
-
-
-# Print
-## Recipe #1
-## Recipe #2
-
-# Manuscript 
-## Recipe #1
-## Recipe #2
-
-# Image
-## Recipe #1
 A recipe may look like this example: https://github.com/altomator/Introduction-to-deep-learning
 
+# Natural Language processing (NLP).  
+- named entity extraction & linking + information retrieval
+- topic modeling +  information retrieval
+- text classification + Dewey subject indexing for cataloguing
+- computational semantics + text similarity (search)
+...
+
+## Recipe #1
+## Recipe #2
+
+# Handwritten text recognition (HTR) 
+HTR + full text indexing
+
+## Recipe #1
+## Recipe #2
+
+# Document analysis
+- article recognition + newspapers / dictionaries / sales catalogues (arts, coins/medals...)
+- tables recognition + census tables / stock market tables
+- document classification + authorship attribution 
+
+## Recipe #1
+## Recipe #2
+
+# Computer vision
+## Recipe #1
 ## Recipe #2
 ...
