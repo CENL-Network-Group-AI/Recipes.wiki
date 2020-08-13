@@ -1,6 +1,6 @@
 # Images Classification ![Statut](https://img.shields.io/badge/-on_going-yellow)
 
-* Convolutional Neural Networks (CNN) and Transfer Learning for Heritage Images Classification * 
+*Convolutional Neural Networks (CNN) and Transfer Learning for Heritage Images Classification* 
 
 This recipe exposes an image classification scenario, aiming to deduce the technique or genre of images (picture, drawing, map...) using a Convolutional Neural Networks trained model (supervised approach with transfer learning).
 
