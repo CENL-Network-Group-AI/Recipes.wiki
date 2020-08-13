@@ -3,6 +3,7 @@
 *Sub-title* (optional)
 
 Short presentation of the recipe. What is the library use case for this recipe?
+https://github.com/altomator/Introduction-to-deep-learning
 
 ## Goals
 
