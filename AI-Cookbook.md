@@ -34,7 +34,7 @@ https://github.com/altomator/Introduction-to-deep-learning
 ### Recipe #5: Audio transcription for information retrieval
 
  
-
-_To add a new, use the [recipe template](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Recipe-template)_
+ 
+_To add a new AI recipe, use the [recipe template](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Recipe-template)_
 
 ...
