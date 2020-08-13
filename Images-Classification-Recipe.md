@@ -4,6 +4,7 @@
 
 This recipe exposes an image classification scenario, aiming to deduce the technique or genre of images (picture, drawing, map...) using a Convolutional Neural Networks trained model (supervised approach with transfer learning).
 
+![image classification principle](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/cnn.jpg)
 
 This recipe may have various library use cases, particularly for cataloguing and information retrieval systems.  
 
