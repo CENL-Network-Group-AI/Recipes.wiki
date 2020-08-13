@@ -1,16 +1,16 @@
 
-#List of AI recipes #
+# List of AI recipes 
 
 
 
-# Natural Language processing (NLP)  
-## Recipe #1: Named entity extraction & linking for information retrieval
-## Recipe #2: Topic modeling for information retrieval
-## Recipe #3: Text classification for information retrieval
-## Recipe #4: Dewey subject indexing for cataloguing
-## Recipe #5: Computational semantics + text similarity 
-## Recipe #6: Language models
-## Recipe #7: OCR post-correction 
+## Natural Language processing (NLP)  
+### Recipe #1: Named entity extraction & linking for information retrieval
+### Recipe #2: Topic modeling for information retrieval
+### Recipe #3: Text classification for information retrieval
+### Recipe #4: Dewey subject indexing for cataloguing
+### Recipe #5: Computational semantics + text similarity 
+### Recipe #6: Language models
+### Recipe #7: OCR post-correction 
 
 
 # Handwritten Text Recognition (HTR) 
