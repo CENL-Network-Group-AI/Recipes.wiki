@@ -5,7 +5,7 @@
 Short presentation of the recipe. 
 What is the library use case for this recipe?
 
-This recipe is based on [BnF materials](https://github.com/altomator/Introduction-to-deep-learning).
+This recipe is based on [BnF materials](https://github.com/altomator/Introduction_to_Deep_Learning).
 
 ## Goals
 
