@@ -10,7 +10,14 @@ _This recipe is based on [BnF materials](https://github.com/altomator/Introducti
 
 ## Goals
 
-What we're going to learn with this recipe and how
+This recipes includes a basic introduction to neural networks and deep learning (formal neuron model, neural networks and convolutional neural networks) and a hands-on session:
+ *  creation of a training dataset
+  *  training of a classification model with commercial APIs or open source IA frameworks
+  *  application of the model to the heritage images to be classified
+
+
+
+
 
 ## Educational resources
 The material we are offering to realize the recipe.
