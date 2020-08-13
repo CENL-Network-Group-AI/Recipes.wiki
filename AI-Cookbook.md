@@ -27,7 +27,6 @@
 
 ## Computer vision
 ### Recipe #1: Images classification 
-https://github.com/altomator/Introduction-to-deep-learning
 ### Recipe #2: Object detection for information retrieval (CBIR)
 ### Recipe #3: Image similarity for information retrieval (CBIR)
 ### Recipe #4: Video indexing for information retrieval
