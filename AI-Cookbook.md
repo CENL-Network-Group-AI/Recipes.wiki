@@ -35,6 +35,6 @@ https://github.com/altomator/Introduction-to-deep-learning
 
  
 
-_New recipes are added thanks to the [recipe template](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Recipe-template)_
+_To add a new, use the [recipe template](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Recipe-template)_
 
 ...
