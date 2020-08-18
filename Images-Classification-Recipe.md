@@ -23,23 +23,26 @@ _The [IIIF](https://iiif.io/) standard API is leveraged to extract images from d
 
 ### Introduction to the core technology used
 For the theory, see the BnF [github](https://github.com/altomator/Introduction_to_Deep_Learning) for a 45 mn introduction course
-(FR and EN versions).
+(FR and EN versions, [direct link](https://github.com/altomator/Introduction_to_Deep_Learning/tree/master/ppt)).
 
 ### Implementation notes
 
-- prose description
-- resources and skills needed
-- the technical information needed to complete a sub-task of the recipe, or the whole recipe (Jupyter notebooks, detailed Git readme...)
-- training datasets used
-...
+#### Images classification using AI SaaS
+_Prerequisites: IBM Watson Studio account or Google Cloud AutoML account (see the setup document)
+
+##### 1. Use case definition: choice of the source images and the model classes
+
+A 4 classes scenario dataset (picture/drawing/map/noise) can be downloaded [here](https://github.com/altomator/Introduction_to_Deep_Learning/tree/master/images), but it's up to you to build your own use case.
+
+##### 2. Choice of the SaaS platform
+IBM Watson Studio and Google Cloud AutoML
+
+
+#### Images classification using AI frameworks
+_Prerequisites: basic scripting and command line skills (Python scripts are used)
+
 
 ## Other resources 
-- IBM Watson documentation
-- Google AutoML documentation
-Convolutional neural networks:
-* https://towardsdatascience.com/simple-introduction-to-convolutional-neural-networks-cdf8d3077bac (EN)
-* https://www.supinfo.com/articles/single/8037-deep-learning-reseau-convolution (FR)
-- Library of Congress Newspaper Navigator
-- GallicaPix github
+
 
 ...
