@@ -27,19 +27,36 @@ For the theory, see the BnF [github](https://github.com/altomator/Introduction_t
 
 ### Implementation notes
 
-#### Images classification using AI SaaS
-_Prerequisites: IBM Watson Studio account or Google Cloud AutoML account (see the setup document)
+#### A. Images classification using AI SaaS
+_Prerequisites: IBM Watson Studio account or Google Cloud AutoML account (see the setup document)_
 
 ##### 1. Use case definition: choice of the source images and the model classes
 
 A 4 classes scenario dataset (picture/drawing/map/noise) can be downloaded [here](https://github.com/altomator/Introduction_to_Deep_Learning/tree/master/images), but it's up to you to build your own use case.
 
 ##### 2. Choice of the SaaS platform
-IBM Watson Studio and Google Cloud AutoML
+IBM Watson Studio and Google Cloud AutoML have been tested and this [howto](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/ppt/setup_Watson-AutoML.docx) documents the setup of a new user account and the creation of a visual recognition project for both platforms. 
+
+The following steps suppose you are using Watson Studio, but the Google AutoML case is very similar.
+
+##### 3. Creation of a Watson Studio Visual Recognition project 
+
+Once Watson Studio web app is launched, choose the "Classify Images" custom model to create your new classification project.
+
+##### 4. Download of the training dataset 
+
+##### 5. Training of the model
+
+##### 5. Test of the classification model
+
+_In the platform_
+
+_Outside the platform, using code_
 
 
-#### Images classification using AI frameworks
-_Prerequisites: basic scripting and command line skills (Python scripts are used)
+
+#### B. Images classification using AI frameworks
+_Prerequisites: basic scripting and command line skills (Python scripts are used)_
 
 
 ## Other resources 
