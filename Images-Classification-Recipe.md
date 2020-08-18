@@ -22,10 +22,11 @@ _The [IIIF](https://iiif.io/) standard API is leveraged to extract images from d
 ## Educational resources
 
 ### Introduction to the core technology used
-For the theory, see the BnF [github](https://github.com/altomator/Introduction_to_Deep_Learning).
-(FR and EN versions)
+For the theory, see the BnF [github](https://github.com/altomator/Introduction_to_Deep_Learning) for a 45 mn introduction course
+(FR and EN versions).
 
 ### Implementation notes
+
 - prose description
 - resources and skills needed
 - the technical information needed to complete a sub-task of the recipe, or the whole recipe (Jupyter notebooks, detailed Git readme...)
@@ -33,9 +34,12 @@ For the theory, see the BnF [github](https://github.com/altomator/Introduction_t
 ...
 
 ## Other resources 
-Other resources related to this recipe:
-- Scientific material: white papers, papers, conference presentation, etc.
-- Technical material: user guide for the tools, language, scripts, formats used...
-- Training/learning material: blogs, MOOC, books, tutorial...
+- IBM Watson documentation
+- Google AutoML documentation
+Convolutional neural networks:
+* https://towardsdatascience.com/simple-introduction-to-convolutional-neural-networks-cdf8d3077bac (EN)
+* https://www.supinfo.com/articles/single/8037-deep-learning-reseau-convolution (FR)
+- Library of Congress Newspaper Navigator
+- GallicaPix github
 
 ...
