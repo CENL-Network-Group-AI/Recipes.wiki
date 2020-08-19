@@ -80,6 +80,7 @@ Watson studio outputs the confidence scores for all the model's classes.
 
 ![Testing the model](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-3b.png)
 
+At this point, the model could be deployed using SDKs or APIs. The next section demonstrates the API case.
 
 _Outside the platform, using API and code_
 
