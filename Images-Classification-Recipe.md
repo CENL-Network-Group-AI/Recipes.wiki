@@ -55,7 +55,7 @@ _This howto is also documented in a [presentation](https://github.com/altomator/
 
 Once Watson Studio web app is launched, choose the "Classify Images" custom model to create your new classification project.
 
-##### 4. Download of the training dataset 
+##### 4. Downloading the training dataset 
 
 
 ##### 5. Training of the model
@@ -64,7 +64,11 @@ Once Watson Studio web app is launched, choose the "Classify Images" custom mode
 
 _In the platform_
 
-_Outside the platform, using code_
+_Outside the platform, using API and code_
+
+* curl command lines
+* integration in a Python script
+* Jupyter notebook
 
 
 
