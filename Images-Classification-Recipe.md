@@ -93,5 +93,11 @@ Each line describes the best classified class (according to its probability) and
 
 ## Other resources 
 
-https://cloud.google.com/vision/automl/docs/beginners-guide?hl=en
-...
+* [IBM Watson](https://cloud.ibm.com/docs/services/assistant?topic=assistant-getting-started#getting-started) documentation
+* [Google AutoML](https://cloud.google.com/vision/automl/docs) documentation
+* [Google AutoML for beginners](https://cloud.google.com/vision/automl/docs/beginners-guide?hl=en)
+* Convolutional neural networks:
+  * https://towardsdatascience.com/simple-introduction-to-convolutional-neural-networks-cdf8d3077bac (EN)
+  * https://www.supinfo.com/articles/single/8037-deep-learning-reseau-convolution (FR)
+* [Library of Congress Newspaper Navigator](https://github.com/LibraryOfCongress/newspaper-navigator)
+* [GallicaPix proof of concept github](https://github.com/altomator/Image_Retrieval)
