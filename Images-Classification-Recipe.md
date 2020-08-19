@@ -73,12 +73,13 @@ When all the classes are ingested, the training process can start ("Train Model"
 
 ##### 5. Test of the classification model
 
-Local images can be droped on the test page to launch an inference and test the model.
+_On the Watson platform_
+
+Local images can be droped on the test page to launch an inference and test the performance model.
 Watson studio outputs the confidence scores for all the model's classes.
 
 ![Testing the model](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-3b.png)
 
-_In the platform_
 
 _Outside the platform, using API and code_
 
