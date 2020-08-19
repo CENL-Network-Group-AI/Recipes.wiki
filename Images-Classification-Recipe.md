@@ -34,6 +34,10 @@ _Prerequisites: IBM Watson Studio account or Google Cloud AutoML account (see th
 
 A four classes scenario dataset (picture/drawing/map/noise) can be downloaded [here](https://github.com/altomator/Introduction_to_Deep_Learning/tree/master/images), but it's up to you to build your own use case.
 
+The dataset illustrates this scenario:
+* filtering of "noisy" illustrations (blank pages, text pages)
+* illustrations classification in 3 categories (picture, drawing, map)
+
 ##### 2. Choice of the SaaS platform
 IBM Watson Studio and Google Cloud AutoML have been tested and this [howto](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/ppt/setup_Watson-AutoML_EN.docx) documents the setup of a new user account and the creation of a visual recognition project for both platforms. 
 
