@@ -39,7 +39,11 @@ The dataset illustrates this scenario:
 * filtering of "noisy" illustrations (blank pages, text pages)
 * illustrations classification in 3 categories (picture, drawing, map)
 
+![noise](https://gallica.bnf.fr/ark:/12148/btv1b10527567k/f2.thumbnail)
 ![picture](https://camo.githubusercontent.com/2c9753fb99f1e977095bfab6c619887abfaefc30/68747470733a2f2f67616c6c6963612e626e662e66722f61726b3a2f31323134382f62747631623533303836393636622f66312f2e7468756d626e61696c)
+![drawing](https://camo.githubusercontent.com/53b518efdf4d7836448392c20f34e07cf8ed9394/68747470733a2f2f67616c6c6963612e626e662e66722f61726b3a2f31323134382f62747631623130323230313334372f66312f2e7468756d626e61696c)
+![map](https://camo.githubusercontent.com/bd4abe2739cd5241ad5596c492b2dc284cb9f6c8/68747470733a2f2f67616c6c6963612e626e662e66722f61726b3a2f31323134382f62747631623532353034303433712f66312f2e7468756d626e61696c)
+
 
 ##### 2. Choice of the SaaS platform
 IBM Watson Studio and Google Cloud AutoML have been tested and this [howto](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/ppt/setup_Watson-AutoML_EN.docx) documents the setup of a new user account and the creation of a visual recognition project for both platforms. 
