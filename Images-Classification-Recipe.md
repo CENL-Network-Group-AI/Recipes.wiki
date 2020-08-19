@@ -75,6 +75,19 @@ Three Python [scripts](https://github.com/altomator/Introduction_to_Deep_Learnin
 * retrain.py: the training set is used to train the last layer of the Inception-v3 model. The training dataset path and the generated model path must be defined. The [Inception model](http://download.tensorflow.org/models/image/imagenet/inception-2015-12-05.tgz) is downloaded from the retrain.py script.
 * label_image.py: the evaluation set is labeled by the model. The model path and the input images path must be defined.
 
+To classify a set of images and output the results in a CSV file:
+
+`>python3 label_image.py > out.csv`
+
+Running the script outputs a line per classified image:
+
+`bd   carte dessin filtrecouv filtretxt gravure photo foundClass realClass success imgTest `
+`0.01 0.00  0.96   0.00       0.00      0.03    0.00  dessin     OUT_img   0    btv1b10100491m-1-1.jpg `
+`0.09 0.10  0.34   0.03       0.01      0.40    0.03  gravure    OUT_img   0    btv1b10100495d-1-1.jpg `
+... 
+
+Each line describes the best classified class (according to its probability) and also the probability for all the other classes.
+
 
 ## Other resources 
 
