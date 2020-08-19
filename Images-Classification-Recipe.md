@@ -61,5 +61,5 @@ _Prerequisites: basic scripting and command line skills (Python scripts are used
 
 ## Other resources 
 
-
+https://cloud.google.com/vision/automl/docs/beginners-guide?hl=en
 ...
