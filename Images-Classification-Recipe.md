@@ -53,12 +53,21 @@ _This howto is also documented in a [presentation](https://github.com/altomator/
 
 ##### 3. Creation of a Watson Studio Visual Recognition project 
 
-Once Watson Studio web app is launched, choose the "Classify Images" custom model to create your new classification project.
+Once Watson Studio web app is launched, choose the "Classify Images" custom model to create your new classification project, as described in the howto.
+
+![image classification principle](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-0.jpg)
+
 
 ##### 4. Downloading the training dataset 
+Now you can download your images dataset, each class being a .zip archive.
+![image classification principle](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-1.jpg)
 
+Classes can be renamed, their content may be updated.
+![image classification principle](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-1.jpg)
 
 ##### 5. Training of the model
+When all the classes are ingested, the training process can start ("Train Model" button).
+![image classification principle](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-1.jpg)
 
 ##### 5. Test of the classification model
 
