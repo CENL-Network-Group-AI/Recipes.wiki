@@ -17,7 +17,7 @@ This recipes includes a basic introduction to neural networks and deep learning 
 2.  Training of a classification model with commercial AI platforms or open source IA frameworks
 3.  Application of the model to the heritage images to be classified
 
-_The [IIIF](https://iiif.io/) standard API is leveraged to extract images from digital repositories, but raw files may also be used._ 
+_The [IIIF](https://iiif.io/) standard API is used to extract images from digital repositories, but raw files may also be processed._ 
 
 ## Educational resources
 
