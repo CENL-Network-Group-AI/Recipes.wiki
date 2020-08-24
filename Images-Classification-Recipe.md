@@ -135,6 +135,15 @@ This associated [Jupyter notebook](https://github.com/altomator/Introduction_to_
 The notebook may also be ran in your browser with [Binder](https://mybinder.org/): 
 [![launch the notebook in Binder](https://camo.githubusercontent.com/483bae47a175c24dfbfc57390edd8b6982ac5fb3/68747470733a2f2f6d7962696e6465722e6f72672f62616467655f6c6f676f2e737667)](https://mybinder.org/v2/gh/altomator/Introduction_to_Deep_Learning/master)
 
+After a few minutes, Binder is displayed in your browser. You must see this page:
+
+![Binder is launched](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-binder-1.jpg)
+
+Click on the Binder folder and then on the classify-img-with-iiif-and-watson.ipynb notebook. The notebook opens in a new browser window and you may want to run it, step by step (Shift-Return keys):
+
+![The notebook is running](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-binder-2.jpg)
+
+_Mind to insert your Watson API key and Model ID at section 3!)
 
 
 #### B. Images classification using AI frameworks
