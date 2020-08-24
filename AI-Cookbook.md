@@ -26,7 +26,7 @@
 
 
 ## Computer vision
-### Recipe #1: [Images Classification Recipe](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Images-Classification-Recipe) 
+### Recipe #1: [Images Classification](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Images-Classification-Recipe) 
 ### Recipe #2: Object detection for information retrieval (CBIR)
 ### Recipe #3: Image similarity for information retrieval (CBIR)
 ### Recipe #4: Video indexing for information retrieval
