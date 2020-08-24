@@ -84,8 +84,25 @@ At this point, the model could be deployed using SDKs or APIs. The next section 
 
 _Outside the platform, using API and code_
 
-* curl command lines
-* integration in a Python script
+
+* curl commands
+
+You can now use the Watson REST APIs or the corresponding SDKs to develop applications that interact with the service. 
+These basic curl command lines show a way to interact with the API in a very simple way.
+
+1. To classify an image through its URL:
+
+`> curl -u "apikey:your_api_key" "https://gateway.watsonplatform.net/visual-recognition/api/v3/classify?url=your_URL&version=2018-03-19& classifier_ids=your_model_ID"
+`
+2. To classify a local image:
+
+`> curl -X POST -u "apikey:your_api_key" –F "images_file=@file_path" -F "classifier_ids=your_model_ID""https://gateway.watsonplatform.net/visual-recognition/api/v3/classify?version=2018-03-19"
+`
+
+* Python script
+The very same curl commands may be integrated in a script: 
+
+
 * Jupyter notebook
 
 
