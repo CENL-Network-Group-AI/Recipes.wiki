@@ -89,7 +89,8 @@ Before implementing the model in your code, you need to obtain two pieces of inf
 1. Watson API key
 
 This information is available in your [resources list](https://cloud.ibm.com/resources), under the Services category.
-![Access to the API key](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-resources.png)
+
+![Access to the API key](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-resources.jpg)
 
 After choosing the right service, the API key can then be copied/pasted in your code or downloaded.
 
