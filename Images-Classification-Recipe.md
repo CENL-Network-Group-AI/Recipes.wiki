@@ -96,23 +96,24 @@ After choosing the right service, the API key can then be copied/pasted in your 
 
 2. Model ID
 
-The IBM Watson model ID can be found on the project page, under the Assets tab. 
+The IBM Watson model ID can be found on your project page, under the Assets tab. 
 
 ![Access to the model ID](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-assets.png)
 
 
 You can now use the Watson REST APIs or the corresponding SDKs to develop applications that interact with the service. 
 
-* curl commands
+* **curl commands**
 
 These basic curl command lines show a way to interact with the API in a very simple way.
 
-* To classify an image through its URL: Open a Terminal window and type this command, taking care to replace the fields your_api_key and your_model_ID with the values you just got: 
+To classify an image through its URL: Open a Terminal window and type this command, taking care to replace the fields your_api_key and your_model_ID with the values you just got: 
 
-![Access to the model ID](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-curl.png)
+
 
 `> curl -u "apikey:your_api_key" "https://gateway.watsonplatform.net/visual-recognition/api/v3/classify?url=your_URL&version=2018-03-19& classifier_ids=your_model_ID"
 `
+![Access to the model ID](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-curl.png)
 
 * To classify a local image:
 
@@ -120,11 +121,11 @@ These basic curl command lines show a way to interact with the API in a very sim
 `
 
 
-* Python script
+* **Python script**
 The very same curl commands may be integrated in a script: 
 
 
-* Jupyter notebook
+* **Jupyter notebook**
 
 
 
