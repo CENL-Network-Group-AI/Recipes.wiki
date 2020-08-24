@@ -114,6 +114,11 @@ _To classify an image through its URL_:
 `
 ![Access to the model ID](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-curl.png)
 
+This example displays the classification result of a [Gallica IIIF](https://gallica.bnf.fr/iiif/ark:/12148/btv1b103365619/f16/121,108,1579,2205/500,/0/native.jpg
+) image:  
+* infered class = "photo" 
+* confidence score = 0,843
+
 _To classify a local image_:
 
 `> curl -X POST -u "apikey:your_api_key" –F "images_file=@file_path" -F "classifier_ids=your_model_ID""https://gateway.watsonplatform.net/visual-recognition/api/v3/classify?version=2018-03-19"
@@ -121,10 +126,12 @@ _To classify a local image_:
 
 
 * **Python script**
-The very same curl commands may be integrated in a script: 
+
+The very same curl commands may be integrated in an application script similar to [this one](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/binder/classify-img-with-iiif-and-watson.py), which downloads image document, extract some metadata thanks to the digital library APIs and finally call the Watson model to classify the illustrations.   
 
 
-**Jupyter notebook**
+
+This Jupyter notebook demonstrates the whole process.
 
 
 
