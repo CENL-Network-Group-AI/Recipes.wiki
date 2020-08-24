@@ -27,7 +27,7 @@ For the theory, see the BnF [github](https://github.com/altomator/Introduction_t
 
 ### Implementation notes
 
-#### A. Images classification using AI SaaS
+#### A. Images classification using AI SaaS platforms
 _Prerequisites: IBM Watson Studio account or Google Cloud AutoML account (see the setup [documents](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/ppt/), FR and EN versions)_
 
 ##### 1. Use case definition: choice of the source images and the model classes
