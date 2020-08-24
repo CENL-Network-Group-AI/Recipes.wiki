@@ -59,7 +59,7 @@ Once Watson Studio web app is launched, choose the "Classify Images" custom mode
 
 
 ##### 4. Downloading the training dataset 
-Now you can download your images dataset, each class being a .zip archive.
+Now, you can download your images dataset, each class being a .zip archive.
 
 ![image classification principle](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-1.png)
 
@@ -84,10 +84,24 @@ At this point, the model could be deployed using SDKs or APIs. The next section 
 
 _Outside the platform, using API and code_
 
+Before implementing the model in your code, you need to obtain two pieces of information: the Watson API key and the model ID.
+
+1. Watson API key
+
+This information is available in your [resources list](https://cloud.ibm.com/resources), under the Services category.
+![Access to the API key](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-resources.png)
+
+After choosing the right service, the API key can then be copied/pasted in your code or downloaded.
+
+2. Model ID
+
+
+
+
+You can now use the Watson REST APIs or the corresponding SDKs to develop applications that interact with the service. 
 
 * curl commands
 
-You can now use the Watson REST APIs or the corresponding SDKs to develop applications that interact with the service. 
 These basic curl command lines show a way to interact with the API in a very simple way.
 
 1. To classify an image through its URL:
