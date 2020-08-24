@@ -132,7 +132,8 @@ The very same curl commands may be integrated in an application script similar t
 
 This associated [Jupyter notebook](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/binder/classify-img-with-iiif-and-watson.ipynb) demonstrates the whole process. (To learn how to launch a Jupyter bnotebook, look at this [documentation](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/what_is_jupyter.html).)
 
-The notebook may also be ran in your browser with [Binder](https://mybinder.org/): [https://camo.githubusercontent.com/483bae47a175c24dfbfc57390edd8b6982ac5fb3/68747470733a2f2f6d7962696e6465722e6f72672f62616467655f6c6f676f2e737667](https://mybinder.org/v2/gh/altomator/Introduction_to_Deep_Learning/master)
+The notebook may also be ran in your browser with [Binder](https://mybinder.org/): 
+[![launch the notebook in Binder](https://camo.githubusercontent.com/483bae47a175c24dfbfc57390edd8b6982ac5fb3/68747470733a2f2f6d7962696e6465722e6f72672f62616467655f6c6f676f2e737667)](https://mybinder.org/v2/gh/altomator/Introduction_to_Deep_Learning/master)
 
 
 
