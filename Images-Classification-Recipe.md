@@ -14,7 +14,7 @@ _This recipe is based on [BnF materials](https://github.com/altomator/Introducti
 
 This recipes includes a basic introduction to neural networks and deep learning (formal neuron model, neural networks, convolutional neural networks, transfer learning) and a hands-on session:
 1.  Creation of an images dataset for training
-2.  Training of a classification model with commercial APIs or open source IA frameworks
+2.  Training of a classification model with commercial AI platforms or open source IA frameworks
 3.  Application of the model to the heritage images to be classified
 
 _The [IIIF](https://iiif.io/) standard API is leveraged to extract images from digital repositories, but raw files may also be used._ 
