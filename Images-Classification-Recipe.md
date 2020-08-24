@@ -127,7 +127,7 @@ _To classify a local image_:
 
 * **Python script**
 
-The very same curl commands may be integrated in an application script similar to [this one](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/binder/classify-img-with-iiif-and-watson.py), which  extract some document metadata thanks to the digital library APIs ([Gallica](http://api.bnf.fr/)), then extracts the images from the DLs repositories (Gallica and the Welcome Collection) using the [IIIF Image](https://iiif.io/api/image/3.0/) protocol, and finally call a Watson model to classify the illustrations.   
+The very same curl commands may be integrated in an application script similar to [this one](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/binder/classify-img-with-iiif-and-watson.py), which  extract some document metadata thanks to the digital library APIs ([Gallica](http://api.bnf.fr/)), then extracts the images from the DLs repositories (Gallica and the [Welcome Collection](https://wellcomecollection.org/)) using the [IIIF Image](https://iiif.io/api/image/3.0/) protocol, and finally call a Watson model to classify the illustrations.   
 
 
 This associated [Jupyter notebook](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/binder/classify-img-with-iiif-and-watson.ipynb) demonstrates the whole process. (To learn how to launch a Jupyter bnotebook, look at this [documentation](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/what_is_jupyter.html).)
