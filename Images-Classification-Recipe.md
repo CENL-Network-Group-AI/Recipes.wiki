@@ -164,7 +164,7 @@ An AI framework must be used: TensorFlow (Google), PyTorch (Facebook), CNTK (Mic
 
 This implementation leverages the Inception-v3 model and applies a [transfert learning](https://www.tensorflow.org/tutorials/images/transfer_learning_with_hub) method: the Inception-v3 model last layer is retrained on the images ground truth dataset.
 
-First, [TensorFlow](https://www.tensorflow.org/install?) must be installed.
+First, [TensorFlow](https://www.tensorflow.org/install?) must be installed (if you don't want to install TensorFlow, go to the next section).
 
 Three Python [scripts](https://github.com/altomator/Introduction_to_Deep_Learning/tree/master/classify-with-Tensorflow) (within the Tensorflow framework) are used to train (and evaluate) a local model:
 * split.py: the GT dataset is splitted in a training set (e.g. 2/3) and an evaluation set (1/3). The GT local dataset directory and the training/evaluation ratio must be defined in the script.
@@ -186,7 +186,7 @@ Running the script outputs a line per classified image:
 
 Each line describes the best classified class (according to its probability) and also the probability for all the other classes.
 
-##### Using Google Collab 
+##### Using Google Colab 
 
 to do
 
