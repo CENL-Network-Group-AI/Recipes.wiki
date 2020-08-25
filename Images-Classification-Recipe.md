@@ -27,6 +27,13 @@ For the theory, see this [github](https://github.com/altomator/Introduction_to_D
 
 ### Implementation notes
 
+**Plan**
+A. Images classification using AI SaaS platforms: IBM Watson, Google Cloud AutoML, Google 
+B. Images classification using AI frameworks
+
+
+***
+
 #### A. Images classification using AI SaaS platforms
 _Prerequisites: IBM Watson Studio account or Google Cloud AutoML account (see the setup [documents](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/ppt/), FR and EN versions)_
 
