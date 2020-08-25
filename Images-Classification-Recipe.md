@@ -136,10 +136,13 @@ _To classify a local image_:
 
 * **Python script**
 
-The very same curl commands may be integrated in an application script similar to [this one](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/binder/classify-img-with-iiif-and-watson.py), which  extract some document metadata thanks to the digital library APIs ([Gallica](http://api.bnf.fr/)), then extracts the images from the DLs repositories (Gallica and the [Welcome Collection](https://wellcomecollection.org/)) using the [IIIF Image](https://iiif.io/api/image/3.0/) protocol, and finally calls a Watson model to classify the illustrations.   
+The very same curl commands may be integrated in an application script similar to [this one](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/binder/classify-img-with-iiif-and-watson.py), which  extract some document metadata thanks to the digital library APIs ([Gallica](http://api.bnf.fr/)), then extracts the images from the DLs repositories (Gallica and the [Welcome Collection](https://wellcomecollection.org/)) using the [IIIF Image](https://iiif.io/api/image/3.0/) protocol, and finally calls a Watson model to classify the illustrations. 
 
+The script makes a heavy use of a [Python wrapper for the Gallica APIs](https://github.com/ian-nai/PyGallica), which make easier the  
 
 This associated [Jupyter notebook](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/binder/classify-img-with-iiif-and-watson.ipynb) demonstrates the whole process. (To learn how to launch a Jupyter notebook, look at this [documentation](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/what_is_jupyter.html).)
+
+_Mind to insert your Watson API key and Model ID at section 3!_
 
 The notebook may also be ran in your browser with [Binder](https://mybinder.org/): 
 [![launch the notebook in Binder](https://camo.githubusercontent.com/483bae47a175c24dfbfc57390edd8b6982ac5fb3/68747470733a2f2f6d7962696e6465722e6f72672f62616467655f6c6f676f2e737667)](https://mybinder.org/v2/gh/altomator/Introduction_to_Deep_Learning/master)
@@ -152,7 +155,7 @@ Click on the "binder" folder and then on the classify-img-with-iiif-and-watson.i
 
 ![The notebook is running](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-binder-2.jpg)
 
-_Mind to insert your Watson API key and Model ID at section 3!)_
+
 
 ***
 
