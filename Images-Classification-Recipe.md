@@ -28,7 +28,9 @@ For the theory, see this [github](https://github.com/altomator/Introduction_to_D
 ### Implementation notes
 
 **Plan**
+
 A. Images classification using AI SaaS platforms: IBM Watson, Google Cloud AutoML, Google 
+
 B. Images classification using AI frameworks
 
 
@@ -152,10 +154,12 @@ Click on the "binder" folder and then on the classify-img-with-iiif-and-watson.i
 
 _Mind to insert your Watson API key and Model ID at section 3!)_
 
+***
 
 #### B. Images classification using AI frameworks
 _Prerequisites: basic scripting and command line skills (Python scripts are used)_
 
+##### Using command lines
 An AI framework must be used: TensorFlow (Google), PyTorch (Facebook), CNTK (Microsoft), Caffe2, Keras, etc. 
 
 This implementation leverages the Inception-v3 model and applies a [transfert learning](https://www.tensorflow.org/tutorials/images/transfer_learning_with_hub) method: the Inception-v3 model last layer is retrained on the images ground truth dataset.
@@ -182,6 +186,9 @@ Running the script outputs a line per classified image:
 
 Each line describes the best classified class (according to its probability) and also the probability for all the other classes.
 
+##### Using Google Collab 
+
+to do
 
 ## Other resources 
 
