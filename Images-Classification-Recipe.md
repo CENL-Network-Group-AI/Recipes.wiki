@@ -29,9 +29,9 @@ For the theory, see this [github](https://github.com/altomator/Introduction_to_D
 
 **Plan**
 
-A. Images classification using AI SaaS platforms: IBM Watson, Google Cloud AutoML, Google 
+A. Images classification using AI SaaS platforms: IBM Watson, Google Cloud AutoML
 
-B. Images classification using AI frameworks
+B. Images classification using AI frameworks: TensorFlow
 
 
 ***
