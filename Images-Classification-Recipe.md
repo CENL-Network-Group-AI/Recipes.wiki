@@ -22,7 +22,7 @@ _The [IIIF](https://iiif.io/) standard API is used to extract images from digita
 ## Educational resources
 
 ### Introduction to the core technology used
-For the theory, see the BnF [github](https://github.com/altomator/Introduction_to_Deep_Learning) for a 45 mn introduction course
+For the theory, see this [github](https://github.com/altomator/Introduction_to_Deep_Learning) for a 45 mn introduction course
 (FR and EN versions, [direct link](https://github.com/altomator/Introduction_to_Deep_Learning/tree/master/ppt)).
 
 ### Implementation notes
