@@ -140,7 +140,7 @@ The very same curl commands may be integrated in an application script similar t
 
 The script makes a heavy use of a [Python wrapper for the Gallica APIs](https://github.com/ian-nai/PyGallica), which make easier the  
 
-This associated [Jupyter notebook](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/binder/classify-img-with-iiif-and-watson.ipynb) demonstrates the whole process. (To learn how to launch a Jupyter notebook, look at this [documentation](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/what_is_jupyter.html).)
+This associated [Jupyter notebook](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/binder/classify-img-with-iiif-and-watson.ipynb) demonstrates the whole process an allows you to play with the code and to call your personal Watson models on your images. (To learn how to launch a Jupyter notebook, look at this [documentation](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/what_is_jupyter.html).)
 
 _Mind to insert your Watson API key and Model ID at section 3!_
 
