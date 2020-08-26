@@ -6,4 +6,8 @@
 
 # Computer Vision
 
-## Image Classification
+## [Image Classification](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Images-Classification-Recipe)
+
+***
+
+Recipe Template
