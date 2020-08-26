@@ -6,6 +6,15 @@ Copy/paste a status after the title:
 
 *Sub-title* (optional)
 
+**Keywords**: ...
+
+**Approaches**: ...
+
+**Tools**: ...
+
+
+***
+
 Short presentation of the recipe. What is the library use case for this recipe?
 
 ## Goals
