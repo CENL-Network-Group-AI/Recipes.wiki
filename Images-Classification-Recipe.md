@@ -6,7 +6,7 @@
 
 **Approaches**: convolutional neural networks, transfert learning
 
-**Tools**: IBM Watson, Google Cloud AutoML, Google Colab, Tensorflow, Python, IIIF
+**Tools**: IBM Watson Studio, Google Cloud AutoML, Google Colab, Tensorflow, Python, IIIF
 
 
 ***
