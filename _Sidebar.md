@@ -1,12 +1,12 @@
-# NLP
+## NLP
 
-# HTR
+## HTR
 
-# Document Analysis
+## Document Analysis
 
-# Computer Vision
+## Computer Vision
 
-## [Image Classification](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Images-Classification-Recipe)
+*  [Image Classification](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Images-Classification-Recipe)
 
 ***
 
