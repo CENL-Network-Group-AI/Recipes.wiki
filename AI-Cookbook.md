@@ -25,14 +25,15 @@
 ## Handwritten Text Recognition (HTR) 
 
 ### Recipe #1: HTR for full text indexing
-### Recipe #2: Authorship attribution
+### Recipe #2: Authorship or scripting attribution
 
 
 ## Document Analysis
-### Recipe #1: Article recognition for newspapers, dictionaries, sales catalogues (arts, coins/medals...)
-### Recipe #2: Tables recognition (census tables, stock market, etc.)
-### Recipe #3: Document classification 
-### Recipe #4: Document segmentation (text/image)
+### Recipe #1: Document classification 
+### Recipe #2: Document segmentation
+### Recipe #3: Article recognition for newspapers, dictionaries, sales catalogues (arts, coins/medals...)
+### Recipe #4: Tables recognition (census tables, stock market, etc.)
+### Recipe #5: Document dating
 
 
 ## Computer vision
