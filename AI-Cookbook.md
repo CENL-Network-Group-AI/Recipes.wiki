@@ -27,11 +27,25 @@
 
 ## Computer vision
 ### Recipe #1: [Images Classification](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Images-Classification-Recipe) 
-### Recipe #2: Object detection for information retrieval (CBIR)
-### Recipe #3: Image similarity for information retrieval (CBIR)
-### Recipe #4: Video indexing for information retrieval
-### Recipe #5: Audio transcription for information retrieval
+- pre-treatment of uncatalogued collections (filtering, preindexing, ...)
+- enrichment of digital catalogued collections (creating new metadata) for information retrieval, scientific objectives, etc.
 
+
+### Recipe #2: Object detection 
+- enrichment of digital collections 
+
+### Recipe #3: Image similarity 
+- information retrieval based on visual similarity
+- navigating massive digital collections
+- curation of digital collections (duplicate detection, variant detection)
+
+### Recipe #4: Video indexing 
+- pre-treatment of uncatalogued collections (cutting into sequences, ...)
+- enrichment of digital catalogued collections (creating new metadata) for information retrieval, scientific objectives, etc.
+
+### Recipe #5: Audio transcription 
+- speech to text
+- speaker detection
  
 ***
 
