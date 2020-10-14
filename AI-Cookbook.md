@@ -1,7 +1,7 @@
 
 # List of AI Recipes 
 
-The recipes are classified by technical domain, and for each one, classical use cases are provided.
+The recipes are classified by technical domain, and for each recipe, classical use cases in libraries are provided.
 
 ## Natural Language processing (NLP)  
 ### Recipe #1: Named entity extraction & linking 
