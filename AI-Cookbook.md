@@ -41,7 +41,7 @@
 
 ### Recipe #4: Video indexing 
 - pre-treatment of uncatalogued collections (cutting into sequences, ...)
-- enrichment of digital catalogued collections (creating new metadata) for information retrieval, scientific objectives, etc.
+- enrichment of digital catalogued collections (creating new metadata): object detection, scene classification, etc.
 - subtitles transcription (OCR)
 
 ### Recipe #5: Audio transcription 
