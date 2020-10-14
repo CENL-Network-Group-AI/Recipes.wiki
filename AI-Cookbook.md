@@ -27,7 +27,7 @@
 ### Recipe #1: HTR for full text indexing
 ### Recipe #2: Authorship or scripting attribution
 
-
+.
 ## Document Analysis
 ### Recipe #1: Document classification 
 ### Recipe #2: Document segmentation
@@ -35,7 +35,7 @@
 ### Recipe #4: Tables recognition (census tables, stock market, etc.)
 ### Recipe #5: Document dating
 
-
+.
 ## Computer vision
 ### Recipe #1: [Images Classification](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Images-Classification-Recipe) 
 - pre-treatment of uncatalogued collections (filtering, preindexing, ...)
