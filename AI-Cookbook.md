@@ -44,6 +44,7 @@
 
 ### Recipe #2: Object detection 
 - enrichment of digital collections 
+- visual studies 
 
 ### Recipe #3: Image similarity 
 - information retrieval based on visual similarity
