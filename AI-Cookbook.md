@@ -3,10 +3,20 @@
 
 
 ## Natural Language processing (NLP)  
-### Recipe #1: Named entity extraction & linking for information retrieval
-### Recipe #2: Topic modeling for information retrieval
-### Recipe #3: Text classification for information retrieval
+### Recipe #1: Named entity extraction & linking 
+- enrichment of digital collections (creating new metadata such as person names, organizations, locations) for information retrieval, scientific objectives, etc.
+- establishing links between documents and authority data
+
+### Recipe #2: Topic modeling 
+- understanding large collections of unstructured text documents (text mining)
+- enrichment of digital collections with topics (information retrieval)
+
+### Recipe #3: Text classification 
+- enrichment of digital collections with genres (novel, poetry, science, ...)
+
+
 ### Recipe #4: Dewey subject indexing for cataloguing
+
 ### Recipe #5: Computational semantics + text similarity 
 ### Recipe #6: Language models
 ### Recipe #7: OCR post-correction 
