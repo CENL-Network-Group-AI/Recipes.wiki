@@ -21,7 +21,7 @@
 ### Recipe #6: Language models
 ### Recipe #7: OCR post-correction 
 
-    &nbsp;
+.
 ## Handwritten Text Recognition (HTR) 
 
 ### Recipe #1: HTR for full text indexing
