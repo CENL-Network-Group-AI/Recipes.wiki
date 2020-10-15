@@ -2,6 +2,8 @@
 # List of AI Recipes 
 
 The recipes are classified by technical domain, and for each recipe, classical use cases in libraries are provided.
+  
+
 
 ![Text](https://icons.iconarchive.com/icons/icons8/windows-8/24/Editing-Text-icon.png)
 ## Natural Language processing (NLP)  
