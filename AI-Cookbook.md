@@ -3,7 +3,7 @@
 
 The recipes are classified by technical domain, and for each recipe, classical use cases in libraries are provided.
 
-![Text](https://icons.iconarchive.com/icons/icons8/windows-8/32/Editing-Text-icon.png)
+![Text](https://icons.iconarchive.com/icons/icons8/windows-8/24/Editing-Text-icon.png)
 ## Natural Language processing (NLP)  
 ### Recipe #1: Named entity extraction & linking 
 - enrichment of digital collections (creating new metadata such as person names, organizations, locations) for information retrieval, scientific objectives, etc.
