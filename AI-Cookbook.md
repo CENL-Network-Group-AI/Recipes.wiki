@@ -33,7 +33,7 @@ The recipes are classified by technical domain, and for each recipe, classical u
 ### Recipe #2: Evaluating OCR quality
 
 ***
-
+![pen](https://icons.iconarchive.com/icons/iconsmind/outline/48/Fountain-Pen-icon.png)
 ## Handwritten Text Recognition (HTR) 
 
 ### Recipe #1: HTR 
