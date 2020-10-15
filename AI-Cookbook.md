@@ -26,14 +26,14 @@ The recipes are classified by technical domain, and for each recipe, classical u
 
 ***
 
-![ocr](https://icons.iconarchive.com/icons/icons8/ios7/48/Finance-Bill-icon.png)
+![ocr](https://icons.iconarchive.com/icons/icons8/ios7/24/Finance-Bill-icon.png)
 ## Optical Character Recognition (OCR) 
 
 ### Recipe #1: Training an OCR on a specific corpora
 ### Recipe #2: Evaluating OCR quality
 
 ***
-![pen](https://icons.iconarchive.com/icons/iconsmind/outline/48/Fountain-Pen-icon.png)
+![pen](https://icons.iconarchive.com/icons/iconsmind/outline/24/Fountain-Pen-icon.png)
 ## Handwritten Text Recognition (HTR) 
 
 ### Recipe #1: HTR 
