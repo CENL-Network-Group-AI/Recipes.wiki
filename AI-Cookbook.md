@@ -9,38 +9,58 @@ The recipes are classified by technical domain, and for each recipe, classical u
 - establishing links between documents and authority data
 
 ### Recipe #2: Topic modeling 
-- understanding large collections of unstructured text documents (text mining)
+- understanding large collections of unstructured text documents (text mining use case)
 - enrichment of digital collections with topics (information retrieval)
 
-### Recipe #3: Text classification 
-- enrichment of digital collections with genres (novel, poetry, science, ...)
+### Recipe #3: Text classification, computational semantics, language models
+- enrichment of digitized collections with genres (novel, poetry, science, ...) or other classification schema (Dewey...)
+- cataloguing of born-digital materials
 
+### Recipe #4: OCR post-correction 
+- correction of ocerized collections
+- on the fly correction of OCR
 
-### Recipe #4: Dewey subject indexing for cataloguing
+***
 
-### Recipe #5: Computational semantics + text similarity 
-### Recipe #6: Language models
-### Recipe #7: OCR post-correction 
+## Optical Character Recognition (OCR) 
+
+### Recipe #1: Training an OCR on a specific corpora
+### Recipe #2: Evaluating OCR quality
 
 ***
 
 ## Handwritten Text Recognition (HTR) 
 
-### Recipe #1: HTR for full text indexing
-### Recipe #2: Authorship or scripting attribution
+### Recipe #1: HTR 
+- HTR for full text indexing
+- HTR for transcription 
+
+### Recipe #2: Authorship attribution
+- Attribution of authorship based on handwriting
+- Attribution of style of writing (uncial, carolingian, etc.)
 
 ***
 
 ## Document Analysis
+
 ### Recipe #1: Document classification 
+- pre-treatment of uncatalogued collections (filtering, preindexing, ...) based on the document type (letter, typewritten, map, etc.)
+- enrichment of digital catalogued collections with document types
+
+
 ### Recipe #2: Document segmentation
+- 
+
 ### Recipe #3: Article recognition for newspapers, dictionaries, sales catalogues (arts, coins/medals...)
+
 ### Recipe #4: Tables recognition (census tables, stock market, etc.)
-### Recipe #5: Document dating
+
+### Recipe #5: Date attribution
 
 ***
 
 ## Computer vision
+
 ### Recipe #1: [Images Classification](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Images-Classification-Recipe) 
 - pre-treatment of uncatalogued collections (filtering, preindexing, ...)
 - enrichment of digital catalogued collections (creating new metadata) for information retrieval, scientific objectives, etc.
