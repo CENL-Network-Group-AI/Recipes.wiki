@@ -1,5 +1,5 @@
 
-# List of AI Recipes 
+# AI Recipes 
 
 The recipes are classified by technical domain, and for each recipe, classical use cases in libraries are provided.
 
