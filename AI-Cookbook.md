@@ -26,6 +26,7 @@ The recipes are classified by technical domain, and for each recipe, classical u
 
 ***
 
+![ocr](https://icons.iconarchive.com/icons/icons8/ios7/48/Finance-Bill-icon.png)
 ## Optical Character Recognition (OCR) 
 
 ### Recipe #1: Training an OCR on a specific corpora
