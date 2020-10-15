@@ -22,13 +22,15 @@ The recipes are classified by technical domain, and for each recipe, classical u
 ### Recipe #6: Language models
 ### Recipe #7: OCR post-correction 
 
-.
+***
+
 ## Handwritten Text Recognition (HTR) 
 
 ### Recipe #1: HTR for full text indexing
 ### Recipe #2: Authorship or scripting attribution
 
-.
+***
+
 ## Document Analysis
 ### Recipe #1: Document classification 
 ### Recipe #2: Document segmentation
@@ -36,7 +38,8 @@ The recipes are classified by technical domain, and for each recipe, classical u
 ### Recipe #4: Tables recognition (census tables, stock market, etc.)
 ### Recipe #5: Document dating
 
-.
+***
+
 ## Computer vision
 ### Recipe #1: [Images Classification](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Images-Classification-Recipe) 
 - pre-treatment of uncatalogued collections (filtering, preindexing, ...)
