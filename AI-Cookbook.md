@@ -46,7 +46,8 @@ The recipes are classified by technical domain, and for each recipe, classical u
 - Attribution of style of writing (uncial, carolingian, etc.)
 
 ***
-![](https://icons.iconarchive.com/icons/iconsmind/outline/32/Books-icon.png)
+
+![](https://icons.iconarchive.com/icons/iconsmind/outline/32/File-Pictures-icon.png)
 ## Document Analysis
 
 ### Recipe #1: Document classification 
@@ -54,7 +55,7 @@ The recipes are classified by technical domain, and for each recipe, classical u
 - enrichment of digital catalogued collections with document types
 
 
-![](https://icons.iconarchive.com/icons/iconsmind/outline/32/File-Pictures-icon.png)
+
 ### Recipe #2: Document segmentation
 - 
 
@@ -66,6 +67,7 @@ The recipes are classified by technical domain, and for each recipe, classical u
 
 ***
 
+![camera](https://icons.iconarchive.com/icons/iconsmind/outline/32/Camera-5-icon.png)
 ## Computer vision
 
 ### Recipe #1: [Images Classification](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Images-Classification-Recipe) 
