@@ -210,5 +210,6 @@ to do
 * Convolutional neural networks:
   * https://towardsdatascience.com/simple-introduction-to-convolutional-neural-networks-cdf8d3077bac (EN)
   * https://www.supinfo.com/articles/single/8037-deep-learning-reseau-convolution (FR)
+  * [Practical Deep Learning for Coders (fast.ai), chapters 12-13](https://course.fast.ai)
 * [Library of Congress Newspaper Navigator](https://github.com/LibraryOfCongress/newspaper-navigator)
 * [GallicaPix proof of concept github](https://github.com/altomator/Image_Retrieval)
