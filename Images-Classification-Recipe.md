@@ -11,7 +11,7 @@
 
 ***
 
-This recipe exposes an image classification scenario, aiming to deduce the technique or genre of heritage images (picture, drawing, map...) using a Convolutional Neural Networks pretrained model (i.e. a supervised approach with transfer learning). We leverage the classification ability of these  models, trained to detect objects,  to use them on our documents classification scenario.
+This recipe exposes an image classification scenario, aiming to deduce the technique or function of heritage images (picture, drawing, map...) using a Convolutional Neural Networks pretrained model (i.e. a supervised approach with transfer learning). We leverage the classification ability of these  models, trained to detect objects,  to use them on our documents classification scenario.
 
 ![image classification principle](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/cnn.jpg)
 
