@@ -153,7 +153,7 @@ This associated [Jupyter notebook](https://github.com/altomator/Introduction_to_
 
 _Mind to insert your Watson API key and Model ID at section 3!_
 
-The notebook can also be run in your browser with [Binder](https://mybinder.org/), without any installation burden: 
+The notebook can be displayed with [nbviewer](https://nbviewer.jupyter.org/github/altomator/Introduction_to_Deep_Learning/blob/master/binder/classify-img-with-iiif-and-watson.ipynb). It can also be run in your browser with [Binder](https://mybinder.org/), without any installation burden: 
 [![launch the notebook in Binder](https://camo.githubusercontent.com/483bae47a175c24dfbfc57390edd8b6982ac5fb3/68747470733a2f2f6d7962696e6465722e6f72672f62616467655f6c6f676f2e737667)](https://mybinder.org/v2/gh/altomator/Introduction_to_Deep_Learning/master)
 
 After a few minutes, Binder is displayed in your browser. You must see this page:
