@@ -13,7 +13,7 @@
 
 This recipe describes two systems that identifies human faces in digital images. Face detection can be regarded as a specific case of object detection. Face recognition (identifying a person given a person's image) is not covered here.
 
-https://github.com/altomator/Introduction_to_Deep_Learning-2-Face_Detection/blob/main/images/visage.png
+![Example](https://github.com/altomator/Introduction_to_Deep_Learning-2-Face_Detection/blob/main/images/visage.png)
 
 ## Goals
 
