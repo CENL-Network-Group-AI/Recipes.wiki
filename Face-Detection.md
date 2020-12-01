@@ -1,6 +1,6 @@
-# Facial detection ![Statut](https://img.shields.io/badge/-on_going-yellow)
+# Face detection ![Statut](https://img.shields.io/badge/-on_going-yellow)
 
-*Detection faces on images* (optional)
+*Detecting faces on images* (optional)
 
 **Keywords**: face detection
 
@@ -19,3 +19,4 @@ Annotation of visages on heritage material for information retrieval, quantitati
 
 ## Educational resources
 
+See this [github](https://github.com/altomator/Introduction_to_Deep_Learning-2-Face_Detection).
