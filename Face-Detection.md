@@ -1,4 +1,4 @@
-# Face detection ![Statut](https://img.shields.io/badge/-on_going-yellow)
+# Face Detection ![Statut](https://img.shields.io/badge/-on_going-yellow)
 
 *Detecting faces on images* (optional)
 
@@ -11,7 +11,9 @@
 
 ***
 
-Short presentation of the recipe. What is the library use case for this recipe?
+This recipe describes two systems that identifies human faces in digital images. Face detection can be regarded as a specific case of object detection. Face recognition (identifying a person given a person's image) is not covered here.
+
+https://github.com/altomator/Introduction_to_Deep_Learning-2-Face_Detection/blob/main/images/visage.png
 
 ## Goals
 
