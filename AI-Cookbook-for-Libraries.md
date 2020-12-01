@@ -75,9 +75,9 @@ The recipes are classified by technical domain, and for each recipe, classical u
 - enrichment of digital catalogued collections (creating new metadata) for information retrieval, scientific objectives, etc.
 
 
-### Recipe #2: Object detection 
+### Recipe #2: Objects and faces detection 
 - enrichment of digital collections 
-- visual studies 
+- data analysis, visual studies 
 
 ### Recipe #3: Image similarity 
 - information retrieval based on visual similarity
