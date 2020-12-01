@@ -4,7 +4,7 @@
 
 **Keywords**: face detection
 
-**Approaches**: 
+**Approaches**: convolutional neural networks (Single Shot Detector, SSD)
 
 **Tools**: OpenCV/dnn, Google Cloud Vision
 
