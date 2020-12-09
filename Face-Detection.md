@@ -1,6 +1,6 @@
 # Face Detection ![Statut](https://img.shields.io/badge/-on_going-yellow)
 
-*Detecting faces on images* (optional)
+*Detecting faces on images* 
 
 **Keywords**: face detection
 
