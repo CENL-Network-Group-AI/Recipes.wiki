@@ -20,7 +20,7 @@ It relies on a fast generator of rich synthetic documents for the training and a
 
 ## Goals
 
-Extraction of illustrations and texte on heritage material for information retrieval, etc.
+Extraction of illustrations and text on heritage material for information retrieval, etc.
 
 ## Educational resources
 
