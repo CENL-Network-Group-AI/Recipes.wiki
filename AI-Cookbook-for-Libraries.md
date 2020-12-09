@@ -56,8 +56,9 @@ The recipes are classified by technical domain, and for each recipe, classical u
 
 
 
-### Recipe #2: Document segmentation
-- 
+### Recipe #2: [Page segmentation](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Page-segmentation)
+- extraction of text from heritage documents for full text indexing
+- segmentation of illustrations from heritage documents 
 
 ### Recipe #3: Article recognition for newspapers, dictionaries, sales catalogues (arts, coins/medals...)
 
