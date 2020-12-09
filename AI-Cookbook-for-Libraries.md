@@ -7,20 +7,20 @@ The recipes are classified by technical domain, and for each recipe, classical u
 
 
 ![Text](https://icons.iconarchive.com/icons/icons8/windows-8/24/Editing-Text-icon.png)
-## Natural Language processing (NLP)  
+## Natural Language Processing (NLP)  
 ### Recipe #1: Named entity extraction & linking 
 - enrichment of digital collections (creating new metadata such as person names, organizations, locations) for information retrieval, scientific objectives, etc.
 - establishing links between documents and authority data
 
-### Recipe #2: Topic modeling 
+### Recipe #2: Topic Modeling 
 - understanding large collections of unstructured text documents (text mining use case)
 - enrichment of digital collections with topics (information retrieval)
 
-### Recipe #3: Text classification, computational semantics, language models
+### Recipe #3: Text Classification, computational semantics, language models
 - enrichment of digitized collections with genres (novel, poetry, science, ...) or other classification schema (Dewey...)
 - cataloguing of born-digital materials
 
-### Recipe #4: OCR post-correction 
+### Recipe #4: OCR Post-correction 
 - correction of ocerized collections
 - on the fly correction of OCR
 
