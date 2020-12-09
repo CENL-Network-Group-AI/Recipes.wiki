@@ -16,7 +16,7 @@ extracting visual elements such as text lines or illustrations from
 historical documents. It can be used as an offthe-shelf system or fine-tuned on specific dataset. 
 It relies on a fast generator of rich synthetic documents for the training and a fully convolutional network for the extraction. 
 
-![Example](https://github.com/altomator/Introduction_to_Deep_Learning-2-Face_Detection/blob/main/images/visage.png)
+![Example](https://github.com/altomator/Introduction_to_Deep_Learning-2-Face_Detection/blob/main/images/docExtractor.png)
 
 ## Goals
 
