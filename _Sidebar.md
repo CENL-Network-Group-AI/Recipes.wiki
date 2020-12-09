@@ -3,6 +3,7 @@
 ### HTR
 
 ### Document Analysis
+*  [Page Segmentation](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Images-Classification-Recipe)
 
 ### Computer Vision
 
