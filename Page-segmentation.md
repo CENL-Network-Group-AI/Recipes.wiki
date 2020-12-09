@@ -1,4 +1,4 @@
-# Document segmentation ![Statut](https://img.shields.io/badge/-on_going-yellow)
+# Page segmentation ![Statut](https://img.shields.io/badge/-on_going-yellow)
 
 *Detecting text and images on heritage documents* 
 
