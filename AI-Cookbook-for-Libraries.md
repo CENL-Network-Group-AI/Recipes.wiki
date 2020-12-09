@@ -50,21 +50,21 @@ The recipes are classified by technical domain, and for each recipe, classical u
 ![](https://icons.iconarchive.com/icons/iconsmind/outline/32/File-Pictures-icon.png)
 ## Document Analysis
 
-### Recipe #1: Document classification 
+### Recipe #1: Document Classification 
 - pre-treatment of uncatalogued collections (filtering, preindexing, ...) based on the document type (letter, typewritten, map, etc.)
 - enrichment of digital catalogued collections with document types
 
 
 
-### Recipe #2: [Page segmentation](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Page-segmentation)
+### Recipe #2: [Page Segmentation](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Page-segmentation)
 - extraction of text from heritage documents for full text indexing
 - segmentation of illustrations from heritage documents 
 
-### Recipe #3: Article recognition for newspapers, dictionaries, sales catalogues (arts, coins/medals...)
+### Recipe #3: Article Recognition for newspapers, dictionaries, sales catalogues (arts, coins/medals...)
 
-### Recipe #4: Tables recognition (census tables, stock market, etc.)
+### Recipe #4: Tables Recognition (census tables, stock market, etc.)
 
-### Recipe #5: Date attribution
+### Recipe #5: Date Attribution
 
 ***
 
@@ -76,21 +76,21 @@ The recipes are classified by technical domain, and for each recipe, classical u
 - enrichment of digital catalogued collections (creating new metadata) for information retrieval, scientific objectives, etc.
 
 
-### Recipe #2: Objects and [faces detection](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Face-Detection) 
+### Recipe #2: Objects and [Faces Detection](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Face-Detection) 
 - enrichment of digital collections 
 - data analysis, visual studies 
 
-### Recipe #3: Image similarity 
+### Recipe #3: Image Similarity 
 - information retrieval based on visual similarity
 - navigating massive digital collections
 - curation of digital collections (duplicate detection, variant detection)
 
-### Recipe #4: Video indexing 
+### Recipe #4: Video Indexing 
 - pre-treatment of uncatalogued collections (cutting into sequences, ...)
 - enrichment of digital catalogued collections (creating new metadata): object detection, scene classification, etc.
 - subtitles transcription (OCR)
 
-### Recipe #5: Audio transcription 
+### Recipe #5: Audio Transcription 
 - speech to text
 - speaker detection
  
