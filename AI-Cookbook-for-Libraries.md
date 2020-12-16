@@ -16,11 +16,14 @@ The recipes are classified by technical domain, and for each recipe, classical u
 - understanding large collections of unstructured text documents (text mining use case)
 - enrichment of digital collections with topics (information retrieval)
 
-### Recipe #3: Text Classification, computational semantics, language models
+### Recipe #3: Text Classification, computational semantics
 - enrichment of digitized collections with genres (novel, poetry, science, ...) or other classification schema (Dewey...)
 - cataloguing of born-digital materials
 
-### Recipe #4: OCR Post-correction 
+### Recipe #4: Language models
+- creating language models
+
+### Recipe #5: OCR Post-correction 
 - correction of ocerized collections
 - on the fly correction of OCR
 
