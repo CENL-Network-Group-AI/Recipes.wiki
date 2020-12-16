@@ -1,6 +1,6 @@
 # Creating a BERT model ![Statut](https://img.shields.io/badge/-on_going-yellow)
 
-*Sub-title* 
+*Training a transformer-based model for a specific language* 
 
 **Keywords**: BERT
 
@@ -18,7 +18,9 @@ BERT (Bidirectional Encoder Representations from Transformers) is a Transformer-
 BERT language models can be applied to natural language understanding tasks.
 
 ## Educational resources
+
 [Norwegian BERT Models](https://github.com/NBAiLab/notram)
+
 [Swedish BERT Models](https://github.com/Kungbib/swedish-bert-models)
 
 ## Other resources 
