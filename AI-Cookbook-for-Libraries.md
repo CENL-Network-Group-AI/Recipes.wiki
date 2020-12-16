@@ -20,7 +20,7 @@ The recipes are classified by technical domain, and for each recipe, classical u
 - enrichment of digitized collections with genres (novel, poetry, science, ...) or other classification schema (Dewey...)
 - cataloguing of born-digital materials
 
-### Recipe #4: Language models
+### Recipe #4: [Language models]()
 - creating language models
 
 ### Recipe #5: OCR Post-correction 
