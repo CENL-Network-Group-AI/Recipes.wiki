@@ -2,7 +2,7 @@
 
 *Sub-title* (optional)
 
-**Keywords**: ...
+**Keywords**: BERT, 
 
 **Approaches**: ...
 
@@ -11,24 +11,15 @@
 
 ***
 
-Short presentation of the recipe. What is the library use case for this recipe?
+BERT (Bidirectional Encoder Representations from Transformers) is a Transformer-based machine learning technique for natural language processing (NLP), developed by Google (2018-). BERT is a bidirectional (it takes into account the context for each occurrence of a given word), unsupervised language representation, pre-trained on large plain text corpora. 
 
 ## Goals
 
-What we're going to learn with this recipe and how
+BERT language models can be applied to natural language understanding tasks.
 
 ## Educational resources
 The material we are offering to realize the recipe.
 
-### Introduction to the core technology used
-the basic theory
-
-### Implementation notes
-- prose description
-- resources and skills needed
-- the technical information needed to complete a sub-task of the recipe, or the whole recipe (Jupyter notebooks, detailed Git readme...)
-- training datasets used
-...
 
 ## Other resources 
 Other resources related to this recipe:
