@@ -6,7 +6,7 @@
 
 **Approaches**: Transformers
 
-**Tools**: Tensor Processing Unit (TPU), 
+**Tools**: Tensor Processing Unit (TPU), Huggingface Transformers, Pytorch
 
 
 ***
