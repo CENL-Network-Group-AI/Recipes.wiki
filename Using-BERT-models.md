@@ -1,4 +1,4 @@
-# Unsing BERT models ![Statut](https://img.shields.io/badge/-on_going-yellow)
+# Using BERT models ![Statut](https://img.shields.io/badge/-on_going-yellow)
 
 *Training or using a transformer-based model for a specific language* 
 
