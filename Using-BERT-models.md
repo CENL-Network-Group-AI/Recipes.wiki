@@ -19,8 +19,8 @@ BERT language models can be applied to natural language understanding tasks.
 
 ## Educational resources
 
-[Creating Norwegian BERT Models](https://github.com/NBAiLab/notram)
+[Training a BERT model: the Norwegian use case](https://github.com/NBAiLab/notram)
 
-[Using Swedish BERT Models](https://github.com/Kungbib/swedish-bert-models)
+[Using a BERT model: the Swedish use case](https://github.com/Kungbib/swedish-bert-models)
 
 ## Other resources 
