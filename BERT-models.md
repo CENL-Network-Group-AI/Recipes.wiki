@@ -6,7 +6,7 @@
 
 **Approaches**: Transformers
 
-**Tools**: 
+**Tools**: Tensor Processing Unit (TPU)
 
 
 ***
