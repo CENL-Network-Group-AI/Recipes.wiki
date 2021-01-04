@@ -21,7 +21,7 @@ The recipes are classified by technical domain, and for each recipe, classical u
 - cataloguing of born-digital materials
 
 ### Recipe #4: [Language models](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Using-BERT-models)
-- creating language models for NLP tasks 
+- creation and use of language models for NLP tasks 
 
 ### Recipe #5: OCR Post-correction 
 - correction of ocerized collections
