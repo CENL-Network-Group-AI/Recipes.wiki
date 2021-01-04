@@ -13,9 +13,11 @@
 
 BERT (Bidirectional Encoder Representations from Transformers) is a Transformer-based machine learning technique for natural language processing (NLP), developed by Google (2018-). BERT is a bidirectional (it takes into account the context for each occurrence of a given word), unsupervised language representation, pre-trained on large plain text corpora. 
 
+
+
 ## Goals
 
-BERT language models can be applied to natural language understanding tasks.
+BERT language models can be applied to natural language understanding tasks. Libraries end use case is finetuning these language models on specific tasks like summarizing large documents, classification, named entities recognition, etc.
 
 ## Educational resources
 
