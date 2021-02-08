@@ -37,4 +37,4 @@ dhSegment is a tool for Historical Document Processing. Its generic approach all
 
 ## Other resources
 
-- [Probabilistic homogeneity for document image segmentation, (TanLu, AnnDooms)](https://www.sciencedirect.com/science/article/pii/S0031320320303940)
+- [Probabilistic homogeneity for document image segmentation (TanLu, AnnDooms)](https://www.sciencedirect.com/science/article/pii/S0031320320303940)
