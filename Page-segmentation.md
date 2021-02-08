@@ -6,15 +6,11 @@
 
 **Approaches**: convolutional neural networks, synthetic data 
 
-**Tools**: docExtractor
+**Tools**: docExtractor, dhSegment
 
 
 ***
 
-docExtractor is a generic approach for
-extracting visual elements such as text lines or illustrations from
-historical documents. It can be used as an offthe-shelf system or fine-tuned on specific dataset. 
-It relies on a fast generator of rich synthetic documents for the training and a fully convolutional network for the extraction. 
 
 ![Example](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/docExtractor.jpg)
 
@@ -24,4 +20,13 @@ Extraction of illustrations and text on heritage material for information retrie
 
 ## Educational resources
 
-See this [github](https://enherit.enpc.fr/docextractor/).
+### docExtractor
+
+docExtractor is a generic approach for extracting visual elements such as text lines or illustrations from
+historical documents. It can be used as an off the shelf system or fine-tuned on specific dataset. 
+It relies on a fast generator of rich synthetic documents for the training and a fully convolutional network for the extraction. 
+See this [github](https://enherit.enpc.fr/docextractor/). [EnHerit (Enhancing Heritage Image Databases)](https://anr.fr/Project-ANR-17-CE23-0008) project, ANR (2018-2022)
+
+### dhSegment
+
+docExtractor
