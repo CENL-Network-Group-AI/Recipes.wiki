@@ -31,8 +31,6 @@ See this [github](https://enherit.enpc.fr/docextractor/).
 
 ### dhSegment
 
-dhSegment is a tool for Historical Document Processing. Its generic approach allows to segment regions and extract content from different type of documents.
+dhSegment is a tool for Historical Document Processing. Its generic approach allows to segment regions and extract content from different type of documents. See this [github](https://github.com/dhlab-epfl/dhSegment). 
 
-See this [github](https://github.com/dhlab-epfl/dhSegment). 
-
-DHLAB-EPFL, Switzerland
+[DHLAB-EPFL](https://www.epfl.ch/labs/dhlab/), Switzerland
