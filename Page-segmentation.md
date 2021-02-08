@@ -25,8 +25,14 @@ Extraction of illustrations and text on heritage material for information retrie
 docExtractor is a generic approach for extracting visual elements such as text lines or illustrations from
 historical documents. It can be used as an off the shelf system or fine-tuned on specific dataset. 
 It relies on a fast generator of rich synthetic documents for the training and a fully convolutional network for the extraction. 
-See this [github](https://enherit.enpc.fr/docextractor/). [EnHerit (Enhancing Heritage Image Databases)](https://anr.fr/Project-ANR-17-CE23-0008) project, ANR (2018-2022)
+See this [github](https://enherit.enpc.fr/docextractor/). 
+
+[EnHerit (Enhancing Heritage Image Databases)](https://anr.fr/Project-ANR-17-CE23-0008) project, ANR (2018-2022), LIGM Laboratoire d'Informatique Gaspard-Monge, France
 
 ### dhSegment
 
-docExtractor
+dhSegment is a tool for Historical Document Processing. Its generic approach allows to segment regions and extract content from different type of documents.
+
+See this [github](https://github.com/dhlab-epfl/dhSegment). 
+
+DHLAB-EPFL, Switzerland
