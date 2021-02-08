@@ -34,3 +34,7 @@ See this [github](https://enherit.enpc.fr/docextractor/).
 dhSegment is a tool for Historical Document Processing. Its generic approach allows to segment regions and extract content from different type of documents. See this [github](https://github.com/dhlab-epfl/dhSegment). 
 
 [DHLAB-EPFL](https://www.epfl.ch/labs/dhlab/), Switzerland
+
+## Other resources
+
+- [Probabilistic homogeneity for document image segmentation, (TanLu, AnnDooms)](https://www.sciencedirect.com/science/article/pii/S0031320320303940)
