@@ -26,3 +26,6 @@ See this [github](https://github.com/altomator/Introduction_to_Deep_Learning-2-O
 ## Other resources
 
 - [Facial Recognition, Libraries, and Intellectual Freedom](https://blogs.ifla.org/faife/2019/08/19/facial-recognition-libraries-and-intellectual-freedom)
+
+
+
