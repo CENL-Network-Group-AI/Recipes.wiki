@@ -11,14 +11,14 @@
 
 ***
 
-This recipe describes two systems that identifies human faces in digital images. Face detection can be regarded as a specific case of object detection. Face recognition (identifying a person given a person's image) is not covered here.
+This recipe describes systems that identifies objects and concepts in digital images. 
 
 ![Example](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/excelsior.jpg)
 
 ## Goals
 
-Annotation of visages on heritage material for information retrieval, quantitative analysis, visual studies, etc.
+Annotation of objects on heritage material for information retrieval, quantitative analysis, visual studies, etc.
 
 ## Educational resources
 
-See this [github](https://github.com/altomator/Introduction_to_Deep_Learning-2-Face_Detection).
+See this [github](https://github.com/altomator/Introduction_to_Deep_Learning-2-Object_Detection).
