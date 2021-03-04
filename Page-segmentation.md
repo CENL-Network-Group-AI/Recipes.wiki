@@ -18,7 +18,7 @@
 
 Page segmentation is the process by which a digital image of a document page is divided into columns and blocks which are then classified as illustrations, text, tables, etc.
 
-Extraction of illustrations and text allows information retrieval scenarii, document analysis for digital humanities objectives, etc. 
+Automatic extraction of illustrations and text allows information retrieval scenarii, document analysis for digital humanities objectives, etc. 
 
 
 ## Educational resources
