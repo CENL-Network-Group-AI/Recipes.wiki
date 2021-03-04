@@ -38,7 +38,8 @@ dhSegment is a tool for Historical Document Processing. Its generic approach all
 
 [DHLAB-EPFL](https://www.epfl.ch/labs/dhlab/), Switzerland
 
-
+### OCR
+All OCR engines incorporate pre-processing steps, one of which is segmentation (e.g. [Tesseract](all ocr incorporate pre-processing steps, one of which is segmentation)).
 
 ## Other resources
 
