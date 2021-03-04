@@ -201,9 +201,6 @@ Running the script outputs a line per classified image:
 
 Each line describes the best classified class (according to its probability) and also the probability for all the other classes.
 
-##### Using Google Colab 
-
-to do
 
 ## Other resources 
 
@@ -218,5 +215,4 @@ to do
 ## Implementations
 * [Library of Congress Newspaper Navigator](https://github.com/LibraryOfCongress/newspaper-navigator)
 * [BnF GallicaPix](https://github.com/altomator/Image_Retrieval)
-* [New Functionality for Digital Libraries: Enhancing discoverability at the
-National Diet Library](http://library.ifla.org/2537/1/114-satomi-en.pdf)
+* [National Diet Library: New Functionality for Digital Libraries: Enhancing discoverability](http://library.ifla.org/2537/1/114-satomi-en.pdf)
