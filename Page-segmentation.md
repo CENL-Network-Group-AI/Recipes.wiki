@@ -16,7 +16,10 @@
 
 ## Goals
 
-Extraction of illustrations and text on heritage material for information retrieval, etc.
+Page segmentation is the process by which a digital image of a document page is divided into columns and blocks which are then classified as illustrations, text, tables, etc.
+
+Extraction of illustrations and text allows information retrieval scenarii, document analysis for digital humanities objectives, etc. 
+
 
 ## Educational resources
 
@@ -35,8 +38,13 @@ dhSegment is a tool for Historical Document Processing. Its generic approach all
 
 [DHLAB-EPFL](https://www.epfl.ch/labs/dhlab/), Switzerland
 
+
+
 ## Other resources
 
 - [Probabilistic homogeneity for document image segmentation (TanLu, AnnDooms)](https://www.sciencedirect.com/science/article/pii/S0031320320303940)
+
+
+- [Historical Book Analysis Competition (HBA)](http://hba.litislab.eu/), ICDAR 2019
 
 ## Implementations
