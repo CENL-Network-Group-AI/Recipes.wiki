@@ -1,0 +1,1 @@
+[Using a BERT model: the Swedish use case](https://github.com/Kungbib/swedish-bert-models)
