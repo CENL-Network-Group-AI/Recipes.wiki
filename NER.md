@@ -24,6 +24,7 @@
 The Swedish use case 
 https://github.com/Kungbib/swedish-bert-models
 
+### CRF
 
 
 ## Other resources 
