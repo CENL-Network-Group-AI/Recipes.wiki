@@ -79,7 +79,7 @@ The recipes are classified by technical domain, and for each recipe, classical u
 - enrichment of digital catalogued collections (creating new metadata) for information retrieval, scientific objectives, etc.
 
 
-### Recipe #2: [Objects Detection](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Object-Detection) and [Faces Detection](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Face-Detection), Instances search
+### Recipe #2: [Object Detection](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Object-Detection) and [Face Detection](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Face-Detection), Instance Search
 - enrichment of digital collections 
 - data analysis, visual studies 
 
