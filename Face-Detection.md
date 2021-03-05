@@ -6,7 +6,7 @@
 
 **Approaches**: convolutional neural networks (Single Shot Detector, SSD)
 
-**Tools**: OpenCV/dnn, Google Cloud Vision
+**Tools**: OpenCV/dnn, Google Cloud Vision, VGG Image Annotator
 
 
 ***
