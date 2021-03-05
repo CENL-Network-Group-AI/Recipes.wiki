@@ -1,6 +1,6 @@
-# Using BERT models ![Statut](https://img.shields.io/badge/-on_going-yellow)
+# BERT Language Models ![Statut](https://img.shields.io/badge/-on_going-yellow)
 
-*Training or using a transformer-based model for a specific language* 
+*Training a transformer-based model for a specific language* 
 
 **Keywords**: BERT
 
