@@ -1,5 +1,5 @@
 ### NLP
-* [Language Models](https://github.com/CENL-Network-Group-AI/Recipes/wiki/Using-BERT-models) 
+* [Language Models](https://github.com/CENL-Network-Group-AI/Recipes/wiki/BERT-LanguageModels) 
 * [NER](https://github.com/CENL-Network-Group-AI/Recipes/wiki/NER)
 
 ### HTR
