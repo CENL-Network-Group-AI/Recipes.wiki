@@ -21,6 +21,8 @@ BERT language models can be applied to natural language understanding tasks. Lib
 
 ## Educational resources
 
+### National Library of Norway
+
 National Library of Norway released a NB-BERT-Base model. This is based on the same structure as BERT Cased multilingual model, and is trained on a wide variety of Norwegian text (both bokmål and nynorsk) from the last 200 years. The model have been evaluated on NER/POS-tasks  but it is expected that the model also perform good on other tasks.
 
 * [github](https://github.com/NBAiLab/notram) 
@@ -38,7 +40,7 @@ The National Library of Sweden/KBLab releases three pretrained language models b
 
 ## Implementations 
 
-This [Recipe]() shows how the Swedish BERT model have been used for a NER use case.
+This [Recipe](https://github.com/CENL-Network-Group-AI/Recipes/wiki/NER) shows how the Swedish BERT model have been used for a NER use case.
 
 
 
