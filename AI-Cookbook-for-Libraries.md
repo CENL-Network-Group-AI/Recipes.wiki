@@ -8,7 +8,7 @@ The recipes are classified by technical domain, and for each recipe, classical u
 
 ![Text](https://icons.iconarchive.com/icons/icons8/windows-8/24/Editing-Text-icon.png)
 ## Natural Language Processing (NLP)  
-### Recipe #1: Named entity extraction & linking 
+### Recipe #1: [Named entity extraction](https://github.com/CENL-Network-Group-AI/Recipes/wiki/NER) & linking 
 - enrichment of digital collections (creating new metadata such as person names, organizations, locations) for information retrieval, scientific objectives, etc.
 - establishing links between documents and authority data
 
