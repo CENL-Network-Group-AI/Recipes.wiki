@@ -1,6 +1,6 @@
 # NER ![Statut](https://img.shields.io/badge/-on_going-yellow)
 
-*NER* 
+*Named Entity Recogintion* 
 
 **Keywords**: NER
 
@@ -12,12 +12,14 @@
 ***
 
 
-
-
 ## Goals
 
 
 ## Educational resources
+
+### api
+
+### impresso
 
 ### Using a BERT model
 
