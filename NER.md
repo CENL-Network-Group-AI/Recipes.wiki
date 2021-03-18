@@ -14,20 +14,31 @@
 
 ## Goals
 
-Performing named entity recognition in natural language unstructured text or in the text within metadata is useful in a variety of use cases, from document management and knowledge organisation to information retrieval and content analysis.
+Performing named entity recognition (NER) in natural language unstructured text or in the text within metadata is useful in a variety of use cases, from document management and knowledge organisation to information extraction and information retrieval.
 
-The main tasks involve named entity recognition (identify a portion of text as an entity), categorisation (determine the nature of the entity, e.g a person's name) and disambiguation (ascertain a person’s name in a
-non ambiguous manner).
+The main tasks involve named entity recognition (identify a portion of text as an entity), categorisation (determine the nature of the entity, e.g. a person's name), disambiguation/linking (ascertain a person’s name in a
+non ambiguous manner) and relation extraction (discover relations between named entities).
+
+Real world applications of NER in libraries are:
+- information retrieval: named entities used as a resource for information retrieval use cases in digital libraries 
+- population of knowledge bases: enrichment of catalog records with named entities information; linking records between knowledge bases
+- cross-lingual document clustering: documents mentioning the same entities are likely to be linked
+- summarization: named entities are informational ’anchors’ helping to identify key elements of a text
+- anonymization: removing named entities (particularly person's names) from heritage documents
+- text analytics use case: digital humanities, quantitative analysis, etc.
+
 
 ## Educational resources
 
-### api
+### CRF
+
+https://nlp.stanford.edu/software/CRF-NER.html
 
 ### impresso
 
 ### Using a BERT model
 
-The Swedish use case 
+The Swedish use case: 
 https://github.com/Kungbib/swedish-bert-models
 
 ### CRF
