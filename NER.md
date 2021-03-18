@@ -32,6 +32,8 @@ Real world applications of NER in libraries are:
 
 ### CRF
 
+http://nlp.stanford.edu:8080/ner/
+
 https://nlp.stanford.edu/software/CRF-NER.html
 
 ### impresso
@@ -46,7 +48,9 @@ https://github.com/Kungbib/swedish-bert-models
 
 ## Other resources 
 - impresso post blog: [Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)
-- tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
+- impresso tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
+- Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling. Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf
+- resources for named entities (datasets and more): https://damien.nouvels.net/resourcesen/
 
 ## Implementations 
 
