@@ -1,6 +1,6 @@
-# NER ![Statut](https://img.shields.io/badge/-on_going-yellow)
+# Named Entity Recognition ![Statut](https://img.shields.io/badge/-on_going-yellow)
 
-*Named Entity Recogintion* 
+*Named Entity Recognition* 
 
 **Keywords**: NER
 
