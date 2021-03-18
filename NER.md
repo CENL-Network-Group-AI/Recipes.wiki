@@ -14,6 +14,10 @@
 
 ## Goals
 
+Performing named entity recognition in natural language unstructured text or in the text within metadata is useful in a variety of use cases, from document management and knowledge organisation to information retrieval and content analysis.
+
+The main tasks involve named entity recognition (identify a portion of text as an entity), categorisation (determine the nature of the entity, e.g a person's name) and disambiguation (ascertain a person’s name in a
+non ambiguous manner).
 
 ## Educational resources
 
