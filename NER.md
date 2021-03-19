@@ -30,20 +30,35 @@ Real world applications of NER in libraries are:
 
 ## Educational resources
 
-### CRF
+Recognition and categorisation of named entities make use of morphological, lexical or contextual features through rules.
+In real-life systems, these kind of clues are never totally reliable (in particular for ocerised text) and statistical models are needed.
+
+The following sections expose a variety of approaches and techniques for NER.
+
+### Rule-based systems
+
+
+### Machine learning
+
+#### CRF (ConditionalRandom Fields)
 
 http://nlp.stanford.edu:8080/ner/
 
 https://nlp.stanford.edu/software/CRF-NER.html
 
-### impresso
 
-### Using a BERT model
+#### Deep learning (neural networks)
 
-The Swedish use case: 
+impresso
+newseye
+
+
+### Language models 
+
+The Swedish use case (Using a BERT model)
 https://github.com/Kungbib/swedish-bert-models
 
-### CRF
+
 
 
 ## Other resources 
