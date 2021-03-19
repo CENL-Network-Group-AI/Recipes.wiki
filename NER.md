@@ -37,10 +37,7 @@ The following sections expose a variety of approaches and techniques for NER.
 
 ### Rule-based systems (linguistic grammar-based techniques)
 
-Handwritten rule-based systems are the first approach used for NER. 
-
-Rules are generally expressed as regular expressions which combine morphological
-clues (like uppercase), lexical clues (names, titles) and contextual (local grammar) clues.
+Handwritten rule-based systems are the first approach used for NER. Rules are generally expressed as regular expressions which combine morphological clues (like uppercase), lexical clues (names, titles) and contextual (local grammar) clues.
 
 Then the input text needs to traverse a finite-state automaton. A matching rule leads to the action part of the rule for constructing the text annotation.
 
@@ -51,26 +48,19 @@ Notable NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
 - [NOOJ](http://www.nooj-association.org) (Java app)
 - [Unitex/GramLab](https://unitexgramlab.org/fr (IDE)
 
-**Pro/Cons**:  Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...). These resources are for development and evaluation
+**Pro/Cons**:  Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...), which can be very time consuming. These resources are used for development and evaluation. *Developer is in control of the overall annotation pipeline.*
 
 
 ### Machine learning (statistical models)
 
+Annotators create annotated text corpora according to the target typology of entities.
+Statistical model learns from these annotated data. 
 
-**Pro/Cons**: 
+Data is used for training, development and evaluation, and developer only specifies features,
+statistical model, and learning algorithm.
 
-Annotators create annotated
-corpora with target labels
-• Tools are typically
-language-independent
-• Statistical model learns
-(generalizes) from data
-• Developer specifies features,
-statistical model, and
-learning algorithm
-• Data is used for training,
-development and evaluation
-• Annotated data is in control
+**Pro/Cons**: Tools are language-independent and the annotation task does not require skilled linguists. But statistical NER typically requires a large amount of manually annotated training data. *Annotated data is in control*.
+
 
 #### CRF (ConditionalRandom Fields)
 
