@@ -35,10 +35,32 @@ In real-life systems, these kind of clues are never totally reliable (in particu
 
 The following sections expose a variety of approaches and techniques for NER.
 
-### Rule-based systems
+### Rule-based systems (linguistic grammar-based techniques)
 
+Handwritten rule-based systems are the first approach used for NER. 
 
-### Machine learning
+Rules are generally expressed as regular expressions which combine morphological
+clues (like uppercase), lexical clues (names, titles) and contextual (local grammar) clues.
+
+Then the input text needs to traverse a finite-state automaton. A matching rule leads to the action part of the rule for constructing the text annotation.
+
+Notable NER platforms like GATE, OpenNLP, etc. support rule-based NER:
+
+- GATE supports NER across many languages and domains out of the box (graphical interface and Java API).
+- OpenNLP includes rule-based and statistical named-entity recognition.
+- SpaCy.
+
+**Pro/Cons**: 
+
+Developer creates
+language-specific resources
+(gazetteers, automata,
+applications)
+• Data is used for development
+and evaluation
+• Developer is in control
+
+### Machine learning (statistical models)
 
 #### CRF (ConditionalRandom Fields)
 
@@ -53,12 +75,12 @@ impresso
 newseye
 
 
-### Language models 
+#### Language models 
 
 The Swedish use case (Using a BERT model)
 https://github.com/Kungbib/swedish-bert-models
 
-
+### Semisupervised approaches 
 
 
 ## Other resources 
