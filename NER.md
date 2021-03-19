@@ -4,7 +4,7 @@
 
 **Keywords**: NER
 
-**Approaches**:
+**Approaches**: rule-based, machine learning
 
 **Tools**: 
 
