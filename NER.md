@@ -44,23 +44,33 @@ clues (like uppercase), lexical clues (names, titles) and contextual (local gram
 
 Then the input text needs to traverse a finite-state automaton. A matching rule leads to the action part of the rule for constructing the text annotation.
 
-Notable NER platforms like GATE, OpenNLP, etc. support rule-based NER:
+Notable NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
+- [GATE](https://gate.ac.uk/) (graphical interface and Java API),
+- [Apache OpenNLP](https://opennlp.apache.org/) (Java library)
+- [SpaCy](https://spacy.io/) (Python library)
+- [NOOJ](http://www.nooj-association.org) (Java app)
+- [Unitex/GramLab](https://unitexgramlab.org/fr (IDE)
 
-- GATE supports NER across many languages and domains out of the box (graphical interface and Java API).
-- OpenNLP includes rule-based and statistical named-entity recognition.
-- SpaCy.
+**Pro/Cons**:  Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...). These resources are for development and evaluation
+
+
+### Machine learning (statistical models)
+
 
 **Pro/Cons**: 
 
-Developer creates
-language-specific resources
-(gazetteers, automata,
-applications)
-• Data is used for development
-and evaluation
-• Developer is in control
-
-### Machine learning (statistical models)
+Annotators create annotated
+corpora with target labels
+• Tools are typically
+language-independent
+• Statistical model learns
+(generalizes) from data
+• Developer specifies features,
+statistical model, and
+learning algorithm
+• Data is used for training,
+development and evaluation
+• Annotated data is in control
 
 #### CRF (ConditionalRandom Fields)
 
