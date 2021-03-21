@@ -39,7 +39,7 @@ The following sections expose a variety of approaches and techniques for NER.
 
 Handwritten rule-based systems are the first approach used for NER. Rules are generally expressed as regular expressions which combine morphological clues (like uppercase), lexical clues (names, titles) and contextual (local grammar) clues.
 
-Then the input text needs to traverse a finite-state automaton. A matching rule leads to the action part of the rule for constructing the text annotation.
+Then the input text needs to traverse a finite-state automaton. When the automaton strikes a matching rule, it leads to the action part of the rule for constructing the named entity annotation.
 
 Notable NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
 - [GATE](https://gate.ac.uk/) (graphical interface and Java API),
@@ -54,7 +54,7 @@ Notable NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
 ### Machine learning (statistical models)
 
 Annotators create annotated text corpora according to the target typology of entities.
-Statistical model learns from these annotated data. 
+Statistical model can then learns from these annotated data. 
 
 Data is used for training, development and evaluation, and developer only specifies features,
 statistical model, and learning algorithm.
@@ -62,7 +62,8 @@ statistical model, and learning algorithm.
 **Pro/Cons**: Tools are language-independent and the annotation task does not require skilled linguists. But statistical NER typically requires a large amount of manually annotated training data. *Annotated data is in control*.
 
 
-#### CRF (ConditionalRandom Fields)
+#### CRF (Conditional Random Fields)
+
 
 http://nlp.stanford.edu:8080/ner/
 
@@ -71,17 +72,18 @@ https://nlp.stanford.edu/software/CRF-NER.html
 
 #### Deep learning (neural networks)
 
-impresso
-newseye
+See impresso, 
+Newseye projects
 
 
 #### Language models 
 
-The Swedish use case (Using a BERT model)
-https://github.com/Kungbib/swedish-bert-models
+See the [Swedish use case](https://github.com/Kungbib/swedish-bert-models) (Using a BERT model)
+
 
 ### Semisupervised approaches 
 
+tbc
 
 ## Other resources 
 - impresso post blog: [Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)
@@ -91,7 +93,7 @@ https://github.com/Kungbib/swedish-bert-models
 
 ## Implementations 
 
-
+tbc
 
 
 
