@@ -41,10 +41,10 @@ Handwritten rule-based systems are the first approach used for NER. Rules are ge
 
 Then the input text needs to traverse a finite-state automaton. When the automaton strikes a matching rule, it leads to the action part of the rule for constructing the named entity annotation.
 
-Notable NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
+Some NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
 - [GATE](https://gate.ac.uk/) (graphical interface and Java API),
 - [Apache OpenNLP](https://opennlp.apache.org/) (Java library)
-- [SpaCy](https://spacy.io/) (Python library)
+- [SpaCy](https://spacy.io/usage/rule-based-matching) (Python library)
 - [NOOJ](http://www.nooj-association.org) (Java app)
 - [Unitex/GramLab](https://unitexgramlab.org/fr (IDE)
 
@@ -63,11 +63,14 @@ statistical model, and learning algorithm.
 
 
 #### CRF (Conditional Random Fields)
+[Stanford NLP Group's named entity recognizer](https://nlp.stanford.edu/software/CRF-NER.html) is an implementation of linear chain Conditional Random Field (CRF) sequence models. It can be tested [on-line](http://nlp.stanford.edu:8080/ner/).
+
+Stanford NER is available for download and the package includes components for command-line invocation, running as a server and a Java API.
+
+https://github.com/EuropeanaNewspapers/ner-corpora
 
 
-http://nlp.stanford.edu:8080/ner/
 
-https://nlp.stanford.edu/software/CRF-NER.html
 
 
 #### Deep learning (neural networks)
