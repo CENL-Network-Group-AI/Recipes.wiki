@@ -68,7 +68,9 @@ statistical model, and learning algorithm.
 
 Stanford NER is available for download and the package includes components for command-line invocation, running as a server and a Java API.
 
-https://github.com/EuropeanaNewspapers/ner-corpora
+Stanford NER has been used for applying NER to newspapers during the Europeana Newspaper project. Annotated datasets and tools can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora).
+
+
 
 
 
