@@ -66,9 +66,11 @@ statistical model, and learning algorithm.
 #### CRF (Conditional Random Fields)
 [Stanford NLP Group's named entity recognizer](https://nlp.stanford.edu/software/CRF-NER.html) is an implementation of linear chain Conditional Random Field (CRF) sequence models. It can be tested [on-line](http://nlp.stanford.edu:8080/ner/).
 
+![Stanford NER](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/standford.jpg)
+
 Stanford NER is available for download and the package includes components for command-line invocation, running as a server and a Java API.
 
-Stanford NER has been used for applying NER to newspapers during the Europeana Newspaper project. Annotated datasets and tools can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora).
+Stanford NER has been used for applying NER to heritage newspapers during the Europeana Newspapers project. Annotated datasets (IOB format) can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A trained model for French is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers).
 
 
 
