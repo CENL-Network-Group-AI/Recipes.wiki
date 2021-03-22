@@ -11,6 +11,7 @@
 
 ***
 
+![NER on newspapers](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/NER.jpg)
 
 ## Goals
 
