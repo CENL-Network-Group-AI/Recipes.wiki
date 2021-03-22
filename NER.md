@@ -80,6 +80,7 @@ Newseye projects
 
 See the [Swedish use case](https://github.com/Kungbib/swedish-bert-models) (Using a BERT model)
 
+https://www.depends-on-the-definition.com/named-entity-recognition-with-bert/
 
 ### Semisupervised approaches 
 
@@ -89,7 +90,9 @@ tbc
 - impresso post blog: [Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)
 - impresso tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
 - Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling. Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf
-- resources for named entities (datasets and more): https://damien.nouvels.net/resourcesen/
+- Resources for named entities (datasets and more): https://damien.nouvels.net/resourcesen/
+- [IOB format](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
+
 
 ## Implementations 
 
