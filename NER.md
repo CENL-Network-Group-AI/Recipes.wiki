@@ -65,12 +65,10 @@ statistical model, and learning algorithm.
 
 
 #### CRF (Conditional Random Fields)
-[Stanford NLP Group's named entity recognizer](https://nlp.stanford.edu/software/CRF-NER.html) is an implementation of linear chain Conditional Random Field (CRF) sequence models. 
 
-A good introduction to Conditional Random Field is quoted in the resources section.
+Conditional random field (CRF) are a class of statistical modeling method used for structured prediction. A CRF model can take context into account and consider "neighboring" samples, which is essential for text processing. For natural language processing, linear chain CRFs are popular, which implement sequential dependencies in the predictions. Introductions to Conditional Random Field are quoted in the resources section.
 
-
-Stanford NER is available for download and the package includes components for command-line invocation, running as a server and a Java API. It can also be tested [on line](http://nlp.stanford.edu:8080/ner/).
+[Stanford NLP Group's named entity recognizer](https://nlp.stanford.edu/software/CRF-NER.html) is an implementation of linear chain CRF sequence models. Stanford NER is available for download and the package includes components for command-line invocation, running as a server and a Java API. It can also be tested [on line](http://nlp.stanford.edu:8080/ner/).
 
 ![Stanford NER](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/stanford.png)
 
