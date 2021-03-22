@@ -21,12 +21,12 @@ The main tasks involve named entity recognition (identify a portion of text as a
 non ambiguous manner) and relation extraction (discover relations between named entities).
 
 Real world applications of NER in libraries are:
-- information retrieval: named entities used as a resource for information retrieval use cases in digital libraries 
-- population of knowledge bases: enrichment of catalog records with named entities information; linking records between knowledge bases
-- cross-lingual document clustering: documents mentioning the same entities are likely to be linked
-- summarization: named entities are informational ’anchors’ helping to identify key elements of a text
-- anonymization: removing named entities (particularly person's names) from heritage documents
-- text analytics use case: digital humanities, quantitative analysis, etc.
+- *information retrieval*: named entities used as a resource for information retrieval use cases in digital libraries 
+- *population of knowledge bases*: enrichment of catalog records with named entities information; linking records between knowledge bases
+- *cross-lingual document clustering*: documents mentioning the same entities are likely to be linked
+- *summarization*: named entities are informational ’anchors’ helping to identify key elements of a text
+- *anonymization*: removing named entities (particularly person's names) from documents
+- *text analytics use case*: digital humanities, quantitative analysis, etc.
 
 
 ## Educational resources
