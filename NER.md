@@ -79,17 +79,16 @@ Stanford NER has been used for applying NER to heritage newspapers during the Eu
 
 
 
-
-
-
-
 #### Deep learning (neural networks)
 
-See impresso, 
-Newseye projects
+tbc
+
+See impresso, NewsEye projects
 
 
 #### Language models 
+
+tbc
 
 See the [Swedish use case](https://github.com/Kungbib/swedish-bert-models) (Using a BERT model)
 
