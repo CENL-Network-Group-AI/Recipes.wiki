@@ -12,6 +12,8 @@
 ***
 
 ![NER on newspapers](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/NER.jpg)
+<sup>NER applied to a newspaper (The New York Herald, 1888)</sup>
+ 
 
 ## Goals
 
