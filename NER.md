@@ -66,11 +66,16 @@ statistical model, and learning algorithm.
 
 
 #### CRF (Conditional Random Fields)
-[Stanford NLP Group's named entity recognizer](https://nlp.stanford.edu/software/CRF-NER.html) is an implementation of linear chain Conditional Random Field (CRF) sequence models. It can be tested [on-line](http://nlp.stanford.edu:8080/ner/).
+[Stanford NLP Group's named entity recognizer](https://nlp.stanford.edu/software/CRF-NER.html) is an implementation of linear chain Conditional Random Field (CRF) sequence models. 
+
+A good introduction to Conditional Random Field is qouted in the resources section.
+
+
+
+
+Stanford NER is available for download and the package includes components for command-line invocation, running as a server and a Java API. It can also be tested [on line](http://nlp.stanford.edu:8080/ner/).
 
 ![Stanford NER](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/stanford.png)
-
-Stanford NER is available for download and the package includes components for command-line invocation, running as a server and a Java API.
 
 Stanford NER has been used for applying NER to heritage newspapers during the Europeana Newspapers project. Annotated datasets (IOB format) can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A trained model for French is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers).
 
@@ -99,14 +104,16 @@ tbc
 ## Other resources 
 - impresso post blog: [Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)
 - impresso tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
-- Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling. Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf
+- Conditional Random Fields:
+  - Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling. Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf
+  - [Introduction to CRF](https://arxiv.org/abs/1011.4088)
 - Resources for named entities (datasets and more): https://damien.nouvels.net/resourcesen/
 - [IOB format](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
 
 
 ## Implementations 
-
-tbc
+- NER for information retrieval:
+  - [Retronews](https://www.retronews.fr/)
 
 
 
