@@ -31,8 +31,7 @@ Real world applications of NER in libraries are:
 
 ## Educational resources
 
-Recognition and categorisation of named entities make use of morphological, lexical or contextual features through rules.
-In real-life systems, these kind of clues are never totally reliable (in particular for ocerised text) and statistical models are needed.
+Recognition and categorisation of named entities make use of morphological, lexical or contextual features through rules, gazetters and other linguistic resources. In real-life systems, these kind of clues are never totally reliable (in particular for ocerised text) and statistical models are needed.
 
 The following sections expose a variety of approaches and techniques for NER.
 
@@ -49,7 +48,7 @@ Some NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
 - [NOOJ](http://www.nooj-association.org) (Java app)
 - [Unitex/GramLab](https://unitexgramlab.org/fr (IDE)
 
-The impresso NER tutorial includes a hand-on session on a [rule-based](https://github.com/impresso/named-entity-tutorial-dh2019/tree/master/rule-based) system and its Gazetteers component.
+The impresso NER tutorial includes a hand-on session on a [rule-based](https://github.com/impresso/named-entity-tutorial-dh2019/tree/master/rule-based) system and its gazetteers component.
  
 **Pro/Cons**:  Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...), which can be very time consuming. These resources are used for development and evaluation. *Developer is in control of the overall annotation pipeline.*
 
@@ -68,9 +67,7 @@ statistical model, and learning algorithm.
 #### CRF (Conditional Random Fields)
 [Stanford NLP Group's named entity recognizer](https://nlp.stanford.edu/software/CRF-NER.html) is an implementation of linear chain Conditional Random Field (CRF) sequence models. 
 
-A good introduction to Conditional Random Field is qouted in the resources section.
-
-
+A good introduction to Conditional Random Field is quoted in the resources section.
 
 
 Stanford NER is available for download and the package includes components for command-line invocation, running as a server and a Java API. It can also be tested [on line](http://nlp.stanford.edu:8080/ner/).
@@ -106,7 +103,7 @@ tbc
 - impresso tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
 - Conditional Random Fields:
   - Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling. Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf
-  - [Introduction to CRF](https://arxiv.org/abs/1011.4088)
+  - [Introduction to CRF](https://arxiv.org/abs/1011.4088), [FR](http://clement.chatelain.free.fr/docs/crf.pdf)
 - Resources for named entities (datasets and more): https://damien.nouvels.net/resourcesen/
 - [IOB format](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
 
