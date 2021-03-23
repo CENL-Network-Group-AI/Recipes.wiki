@@ -48,7 +48,8 @@ Commercial AI or NLP platforms on line demos can give a broad sense of what NER 
 Text samples (e.g. taken from the [New York Herald](https://gallica.bnf.fr/ark:/12148/bpt6k41282831.texteImage)) can be copy/paste to the demos. The following illustration shows an AllenNLP NER model applied to a paragraph of text.
 
 ![AllenNLP demo](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/allenNLP.jpg)
-<sup>An AllenNLP NER model applied to newspaper content</sup>
+
+<sup>AllenNLP NER model applied to newspaper content</sup>
 
 ### Rule-based systems (linguistic grammar-based techniques)
 
