@@ -44,6 +44,7 @@ Commercial AI or NLP platforms on line demos can give a broad sense of what NER 
 - [Google Cloud Natural Language](https://cloud.google.com/natural-language?hl=en)
 - [AllenNLP](https://demo.allennlp.org/named-entity-recognition/named-entity-recognition)
 
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png)
 Text samples (e.g. taken from the [New York Herald](https://gallica.bnf.fr/ark:/12148/bpt6k41282831.texteImage)) can be copy/paste to the demos.
 
 ![AllenNLP demo](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/allenNLP.jpg)
