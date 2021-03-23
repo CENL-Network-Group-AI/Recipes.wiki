@@ -48,7 +48,7 @@ Commercial AI or NLP platforms on line demos can give a broad sense of what NER 
 Text samples (e.g. taken from the [New York Herald](https://gallica.bnf.fr/ark:/12148/bpt6k41282831.texteImage)) can be copy/paste to the demos. The following illustration shows an AllenNLP NER model applied to a paragraph of text.
 
 ![AllenNLP demo](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/allenNLP.jpg)
-<sup>AllenNLP NER</sup>
+<sup>An AllenNLP NER model applied to newspaper content</sup>
 
 ### Rule-based systems (linguistic grammar-based techniques)
 
@@ -87,8 +87,9 @@ Conditional random field (CRF) are a class of statistical modeling method used f
 
 ![Stanford NER](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/stanford.png)
 
-Stanford NER has been used for applying NER to heritage newspapers during the Europeana Newspapers project. Annotated datasets (IOB format) can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A trained model for French is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers).
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) Stanford NER has been used for applying NER to heritage newspapers during the Europeana Newspapers project. Annotated datasets (IOB format) can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A trained model for French is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers).
 
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) A CRF NER model from AllenNLP platform can also be used. The Model Usage tab from the [AllenNLP NER demo page](https://demo.allennlp.org/named-entity-recognition/fine-grained-ner) shows how to proceed. See also this [tutorial](https://docs.allennlp.org/v1.0.0rc3/tutorials/getting_started/using_pretrained_models/)
 
 
 #### Deep learning (neural networks)
