@@ -139,8 +139,9 @@ This example displays the classification result of a [Gallica IIIF](https://gall
 
 _To classify a local image_:
 
-`> curl -X POST -u "apikey:your_api_key" –F "images_file=@file_path" -F "classifier_ids=your_model_ID""https://gateway.watsonplatform.net/visual-recognition/api/v3/classify?version=2018-03-19"
-`
+```sh
+> curl -X POST -u "apikey:your_api_key" –F "images_file=@file_path" -F "classifier_ids=your_model_ID""https://gateway.watsonplatform.net/visual-recognition/api/v3/classify?version=2018-03-19"
+```
 
 
 * **Python script**
