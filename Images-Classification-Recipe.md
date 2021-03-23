@@ -128,8 +128,10 @@ Open a Terminal window and type this command, taking care to replace the fields 
 
 _To classify an image through its URL_:  
 
-`> curl -u "apikey:your_api_key" "https://gateway.watsonplatform.net/visual-recognition/api/v3/classify?url=your_URL&version=2018-03-19& classifier_ids=your_model_ID"
-`
+```sh
+> curl -u "apikey:your_api_key" "https://gateway.watsonplatform.net/visual-recognition/api/v3/classify?url=your_URL&version=2018-03-19& classifier_ids=your_model_ID"
+```
+
 ![Access to the model ID](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/WS-curl.png)
 
 This example displays the classification result of a [Gallica IIIF](https://gallica.bnf.fr/iiif/ark:/12148/btv1b103365619/f16/121,108,1579,2205/500,/0/native.jpg
@@ -189,7 +191,9 @@ Three Python [scripts](https://github.com/altomator/Introduction_to_Deep_Learnin
 
 To classify a set of images and output the results in a CSV file:
 
-`>python3 label_image.py > out.csv`
+```sh
+>python3 label_image.py > out.csv
+```
 
 Running the script outputs a line per classified image:
 
