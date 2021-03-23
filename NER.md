@@ -67,7 +67,7 @@ Some NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) The impresso NER tutorial includes a hand-on session on a [rule-based](https://github.com/impresso/named-entity-tutorial-dh2019/tree/master/rule-based) system and its gazetteers component.
  
-**Pro/Cons**:  Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...), which can be very time consuming. These resources are used for development and evaluation. *Developer is in control of the overall annotation pipeline.*
+**Rule-based Pro/Cons**:  Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...), which can be very time consuming. These resources are used for development and evaluation. *Developer is in control of the overall annotation pipeline.*
 
 
 ### Machine learning (statistical models)
@@ -78,7 +78,7 @@ Statistical model can then learns from these annotated data.
 Data is used for training, development and evaluation, and developer only specifies features,
 statistical model, and learning algorithm.
 
-**Pro/Cons**: Tools are language-independent and the annotation task does not require skilled linguists. But statistical NER typically requires a large amount of manually annotated training data. *Annotated data is in control*.
+**Machine learning Pro/Cons**: Tools are language-independent and the annotation task does not require skilled linguists. But statistical NER typically requires a large amount of manually annotated training data. *Annotated data is in control*.
 
 
 #### CRF (Conditional Random Fields)
