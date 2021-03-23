@@ -98,6 +98,11 @@ It outputs an annotated text with 3 named entity categories (Person, Location, O
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) A CRF NER model from AllenNLP platform can also be used. The Model Usage tab from the [AllenNLP NER demo page](https://demo.allennlp.org/named-entity-recognition/fine-grained-ner) shows how to proceed. See also this [tutorial](https://docs.allennlp.org/v1.0.0rc3/tutorials/getting_started/using_pretrained_models/)
 
+A basic Python script (AllenNLP folder) applied the CRF model to a sample of the New York Herald:
+
+``>pip3  install allennlp==2.1.0 allennlp-models==2.1.0
+>python3 AllenNLP-NER.py
+``
 
 #### Deep learning (neural networks)
 
