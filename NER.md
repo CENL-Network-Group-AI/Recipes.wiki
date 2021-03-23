@@ -42,7 +42,7 @@ The following sections expose a variety of approaches and techniques for NER.
 
 Commercial AI or NLP platforms on line demos can give a broad sense of what NER is when applied to heritage textual documents: 
 - [Google Cloud Natural Language](https://cloud.google.com/natural-language?hl=en)
-- [AllenNLP](https://demo.allennlp.org/named-entity-recognition/named-entity-recognition)
+- [AllenNLP](https://demo.allennlp.org/named-entity-recognition/named-entity-recognition) (Python open source library)
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png)
 Text samples (e.g. taken from the [New York Herald](https://gallica.bnf.fr/ark:/12148/bpt6k41282831.texteImage)) can be copy/paste to the demos.
@@ -63,7 +63,7 @@ Some NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
 - [NOOJ](http://www.nooj-association.org) (Java app)
 - [Unitex/GramLab](https://unitexgramlab.org/fr (IDE)
 
-The impresso NER tutorial includes a hand-on session on a [rule-based](https://github.com/impresso/named-entity-tutorial-dh2019/tree/master/rule-based) system and its gazetteers component.
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) The impresso NER tutorial includes a hand-on session on a [rule-based](https://github.com/impresso/named-entity-tutorial-dh2019/tree/master/rule-based) system and its gazetteers component.
  
 **Pro/Cons**:  Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...), which can be very time consuming. These resources are used for development and evaluation. *Developer is in control of the overall annotation pipeline.*
 
