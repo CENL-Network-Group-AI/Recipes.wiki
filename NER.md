@@ -90,9 +90,9 @@ Conditional random field (CRF) are a class of statistical modeling method used f
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) Stanford NER has been used for applying NER to heritage newspapers during the Europeana Newspapers project. Annotated datasets (IOB format) for a variety of languages can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A trained model for French is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers). After downloading the NER.zip archive, open a terminal and launch the Java annotator:
 
-``
+```sh
 > java -mx500m -cp stanford-ner.jar edu.stanford.nlp.ie.crf.CRFClassifier -loadClassifier BnF.ner-model.ser.gz -outputFormat inlineXML -textFile sample.txt 
-``
+```
 
 It outputs an annotated text with 3 named entity categories (Person, Location, Organization).
 
@@ -100,9 +100,10 @@ It outputs an annotated text with 3 named entity categories (Person, Location, O
 
 A basic Python script (AllenNLP folder) applied the CRF model to a sample of the New York Herald:
 
-``>pip3  install allennlp==2.1.0 allennlp-models==2.1.0
+```sh
+>pip3  install allennlp==2.1.0 allennlp-models==2.1.0
 >python3 AllenNLP-NER.py
-``
+```
 
 #### Deep learning (neural networks)
 
