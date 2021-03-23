@@ -96,6 +96,9 @@ Stanford NER has been used for applying NER to heritage newspapers during the Eu
 
 It outputs an annotated text with 3 named entity categories (Person, Location, Organization).
 
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [post blog](https://www.depends-on-the-definition.com/named-entity-recognition-conditional-random-fields-python/) demonstrates how to use the CRF implementation provided by the sklearn Python package.
+
+
 
 #### Deep learning (neural networks)
 
@@ -111,8 +114,10 @@ A basic Python script ([AllenNLP](https://github.com/CENL-Network-Group-AI/Recip
 ```
 It outputs IOB annotations.
 
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png)  https://www.depends-on-the-definition.com/guide-sequence-tagging-neural-networks-python/
+
 See also impresso, NewsEye projects
-See aso: https://www.depends-on-the-definition.com/guide-sequence-tagging-neural-networks-python/
+
 
 #### Language models 
 
@@ -129,6 +134,7 @@ tbc
 ## Other resources 
 - impresso project post blog: [Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)
 - impresso project NER tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
+- A serie of blog posts on [practical NER](https://www.depends-on-the-definition.com/tags/named-entity-recognition/)
 - Conditional Random Fields:
   - Introduction to CRF: [EN](https://arxiv.org/abs/1011.4088); [FR](http://clement.chatelain.free.fr/docs/crf.pdf)
   - Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. [Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling](http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf). Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. 
