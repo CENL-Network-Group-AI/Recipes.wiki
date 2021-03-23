@@ -140,7 +140,7 @@ tbc
 - NER for information retrieval:
   - [Retronews](https://www.retronews.fr/)
 - NER for automatic metadata generation:
-  - [The European Holocaust Research Infrastructure project](EHRI)(https://blog.ehri-project.eu/2018/08/27/named-entity-recognition/)
+  - [The European Holocaust Research Infrastructure project](https://blog.ehri-project.eu/2018/08/27/named-entity-recognition/) (EHRI)
 
 
 
