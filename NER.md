@@ -141,8 +141,8 @@ tbc
   - [Retronews](https://www.retronews.fr/)
 - NER for automatic metadata generation:
   - [The European Holocaust Research Infrastructure project](https://blog.ehri-project.eu/2018/08/27/named-entity-recognition/) (EHRI)
-- Anonymization:
-  - 
+- Anonymization/pseudonimisation:
+  - [Pseudonymisation des décisions du Conseil d'État (FR)](https://guides.etalab.gouv.fr/pseudonymisation/en-pratique/)
 
 
 
