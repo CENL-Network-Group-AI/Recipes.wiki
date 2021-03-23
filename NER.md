@@ -96,7 +96,7 @@ Conditional random field (CRF) are a class of statistical modeling method used f
 
 It outputs an annotated text with 3 named entity categories (Person, Location, Organization).
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) A CRF NER model from AllenNLP platform can also be used. The Model Usage tab from the [AllenNLP NER demo page](https://demo.allennlp.org/named-entity-recognition/fine-grained-ner) shows how to proceed. See also this [tutorial](https://docs.allennlp.org/v1.0.0rc3/tutorials/getting_started/using_pretrained_models/)
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) A CRF NER model from AllenNLP platform can also be used ("This model identifies a broad range of 16 semantic types in the input text. It is a reimplementation of Lample (2016) and uses a biLSTM with a CRF layer, character embeddings and ELMo embeddings"). The Model Usage tab from the [AllenNLP NER demo page](https://demo.allennlp.org/named-entity-recognition/fine-grained-ner) shows how to proceed. See also this [tutorial](https://docs.allennlp.org/v1.0.0rc3/tutorials/getting_started/using_pretrained_models/)
 
 A basic Python script (AllenNLP folder) applied the CRF model to a sample of the New York Herald:
 
@@ -104,6 +104,8 @@ A basic Python script (AllenNLP folder) applied the CRF model to a sample of the
 >pip3  install allennlp==2.1.0 allennlp-models==2.1.0
 >python3 AllenNLP-NER.py
 ```
+It outputs IOB annotations.
+
 
 #### Deep learning (neural networks)
 
