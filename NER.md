@@ -6,7 +6,7 @@
 
 **Approaches**: rule-based, machine learning
 
-**Tools**: Stanford NER, Corleone
+**Tools**: Stanford NER, Corleone, AllenNLP
 
 
 ***
