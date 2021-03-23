@@ -130,8 +130,9 @@ tbc
 - impresso project post blog: [Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)
 - impresso project NER tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
 - Conditional Random Fields:
+  -[Introduction to CRF](https://arxiv.org/abs/1011.4088), [FR](http://clement.chatelain.free.fr/docs/crf.pdf)
   - Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. [Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling](http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf). Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. 
-  - [Introduction to CRF](https://arxiv.org/abs/1011.4088), [FR](http://clement.chatelain.free.fr/docs/crf.pdf)
+  - [CRF-NER with Python](https://www.depends-on-the-definition.com/named-entity-recognition-conditional-random-fields-python/)
 - Resources for named entities (datasets and more): https://damien.nouvels.net/resourcesen/
 - [IOB format](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
 
