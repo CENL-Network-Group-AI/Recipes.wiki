@@ -84,11 +84,11 @@ statistical model, and learning algorithm.
 
 Conditional random field (CRF) are a class of statistical modeling method used for structured prediction. A CRF model can take context into account and consider "neighboring" samples, which is essential for text processing. For natural language processing, linear chain CRFs are popular, which implement sequential dependencies in the predictions. Introductions to Conditional Random Field are quoted in the resources section.
 
-[Stanford NLP Group's named entity recognizer](https://nlp.stanford.edu/software/CRF-NER.html) is an implementation of linear chain CRF sequence models. Stanford NER is available for download and the package includes components for command-line invocation, running as a server and a Java API. It can also be tested [on line](http://nlp.stanford.edu:8080/ner/).
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) [Stanford NLP Group's named entity recognizer](https://nlp.stanford.edu/software/CRF-NER.html) is an implementation of linear chain CRF sequence models. Stanford NER is available for download and the package includes components for command-line invocation, running as a server and a Java API. It can also be tested [on line](http://nlp.stanford.edu:8080/ner/).
 
 ![Stanford NER](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/stanford.png)
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) Stanford NER has been used for applying NER to heritage newspapers during the Europeana Newspapers project. Annotated datasets (IOB format) for a variety of languages can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A trained model for French is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers). After downloading the NER.zip archive, open a terminal and launch the Java annotator:
+Stanford NER has been used for applying NER to heritage newspapers during the Europeana Newspapers project. Annotated datasets (IOB format) for a variety of languages can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A trained model for French is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers). After downloading the NER.zip archive, open a terminal and launch the Java annotator:
 
 ```sh
 > java -mx500m -cp stanford-ner.jar edu.stanford.nlp.ie.crf.CRFClassifier -loadClassifier BnF.ner-model.ser.gz -outputFormat inlineXML -textFile sample.txt 
