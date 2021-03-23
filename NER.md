@@ -112,7 +112,7 @@ A basic Python script ([AllenNLP](https://github.com/CENL-Network-Group-AI/Recip
 It outputs IOB annotations.
 
 See also impresso, NewsEye projects
-
+See aso: https://www.depends-on-the-definition.com/guide-sequence-tagging-neural-networks-python/
 
 #### Language models 
 
@@ -120,7 +120,7 @@ tbc
 
 See the [Swedish use case](https://github.com/Kungbib/swedish-bert-models) (Using a BERT model)
 
-https://www.depends-on-the-definition.com/named-entity-recognition-with-bert/
+See also: https://www.depends-on-the-definition.com/named-entity-recognition-with-bert/
 
 ### Semisupervised approaches 
 
