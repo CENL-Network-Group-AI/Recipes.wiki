@@ -40,7 +40,7 @@ The following sections expose a variety of approaches and techniques for NER.
 
 ### Introduction
 
-Commercial AI or NLP platforms on line demos can give a broad sense of what NER is when applied to heritage textual documents: 
+Commercial AI or NLP platforms on-line demos can give a broad sense of what NER is when applied to heritage textual documents: 
 - [Google Cloud Natural Language](https://cloud.google.com/natural-language?hl=en)
 - [AllenNLP](https://demo.allennlp.org/named-entity-recognition/named-entity-recognition) (Python open source library)
 
@@ -50,6 +50,7 @@ Text samples (e.g. taken from the [New York Herald](https://gallica.bnf.fr/ark:/
 ![AllenNLP demo](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/allenNLP.jpg)
 
 <sup>AllenNLP NER model applied to newspaper content</sup>
+
 
 ### Rule-based systems (linguistic grammar-based techniques)
 
