@@ -51,6 +51,7 @@ Text samples (e.g. taken from the [New York Herald](https://gallica.bnf.fr/ark:/
 
 <sup>AllenNLP NER model applied to newspaper content</sup>
 
+These out-of-the-box systems have the advantage of being immediately operational, especially for the English language. On the other hand, since NER is known to be domain sensitive, they will not provide the best results.
 
 ### Rule-based systems (linguistic grammar-based techniques)
 
