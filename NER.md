@@ -96,7 +96,7 @@ Stanford NER has been used for applying NER to heritage newspapers during the Eu
 > java -mx500m -cp stanford-ner.jar edu.stanford.nlp.ie.crf.CRFClassifier -loadClassifier BnF.ner-model.ser.gz -outputFormat inlineXML -textFile sample.txt 
 ```
 
-It outputs an annotated text with 3 named entity categories (Person, Location, Organization).
+It outputs an annotated text (inline IOB or inline XML formats) with 3 named entity categories (Person, Location, Organization).
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [post blog](https://www.depends-on-the-definition.com/named-entity-recognition-conditional-random-fields-python/) demonstrates how to use the CRF implementation provided by the sklearn Python package.
 
