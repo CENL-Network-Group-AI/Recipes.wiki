@@ -8,7 +8,7 @@
 
 **Tools**: Stanford NER, Corleone, AllenNLP
 
-## <sup>ToC</sup>
+** Table of content**
 - [Goals](#goals)
 - [Educational resources](#educational-resources)
 - [Educational resources](#educational-resources)
