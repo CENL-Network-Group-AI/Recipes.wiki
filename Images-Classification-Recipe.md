@@ -48,6 +48,8 @@ B. Images classification using AI frameworks: TensorFlow
 #### A. Images classification using AI SaaS platforms
 _Prerequisites: IBM Watson Studio account or Google Cloud AutoML account (see the setup [documents](https://github.com/altomator/Introduction_to_Deep_Learning/blob/master/ppt/), FR and EN versions)_
 
+_Note:_ IBM Watson Visual Recognition is discontinued. Existing instances are supported until 1 December 2021.
+
 ##### 1. Use case definition: choice of the source images and the model classes
 
 A four classes scenario dataset (picture/drawing/map/noise) can be downloaded [here](https://github.com/altomator/Introduction_to_Deep_Learning/tree/master/images), but it's up to you to build your own use case.
