@@ -10,7 +10,7 @@
 
 **Table of content**
 - [Goals](#goals)
-- [Educational resources](#educational-resources)
+- [Tutorial](#tutorial)
 - [Other resources](#other-resources)
 - [Implementations](#Implementations)
 
