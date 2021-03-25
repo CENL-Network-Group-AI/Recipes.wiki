@@ -8,7 +8,7 @@
 
 **Tools**: Stanford NER, Corleone, AllenNLP
 
-***
+### ToC
 - [Goals](#goals)
 - [Educational resources](#educational-resources)
 
