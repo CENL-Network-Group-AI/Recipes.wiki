@@ -110,6 +110,8 @@ It outputs an annotated text (inline IOB or inline XML formats) with 3 named ent
 
 #### Deep learning (neural networks)
 
+Rule-based and statistical NLP methods consider words as atomic symbols. 
+
 tbc
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) AllenNLP platform makes available pretrained models like the Fine Grained Named Entity Recognition tagger: "This model identifies a broad range of 16 semantic types in the input text. It is a reimplementation of Lample (2016) and uses a bi-LSTM with a CRF layer, character embeddings and ELMo embeddings"). The Model Usage tab from the [AllenNLP NER demo page](https://demo.allennlp.org/named-entity-recognition/fine-grained-ner) shows how to proceed. See also this [tutorial](https://docs.allennlp.org/v1.0.0rc3/tutorials/getting_started/using_pretrained_models/).
@@ -122,7 +124,7 @@ A basic Python script ([AllenNLP](https://github.com/CENL-Network-Group-AI/Recip
 ```
 It outputs IOB annotations.
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png)  https://www.depends-on-the-definition.com/guide-sequence-tagging-neural-networks-python/
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) [Sequence tagging with neural networks using Python](https://www.depends-on-the-definition.com/guide-sequence-tagging-neural-networks-python/)
 
 See also impresso, NewsEye projects
 
@@ -149,6 +151,7 @@ tbc
   - Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. [Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling](http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf). Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. 
   - [CRF-NER with Python](https://www.depends-on-the-definition.com/named-entity-recognition-conditional-random-fields-python/)
 - [Resources for named entities](https://damien.nouvels.net/resourcesen/) (datasets and more)
+- https://github.com/juand-r/entity-recognition-datasets
 - [IOB format](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
 
 
