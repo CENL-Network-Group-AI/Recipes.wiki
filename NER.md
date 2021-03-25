@@ -8,6 +8,9 @@
 
 **Tools**: Stanford NER, Corleone, AllenNLP
 
+***
+- [Goals](#goals)
+- [Educational resources](#educational-resources)
 
 ***
 
@@ -15,9 +18,7 @@
 
 <sup>NER applied to a newspaper (*The New York Herald*, 1888). Source: retronews.fr</sup>
  
-***
-- [Goals](#goals)
-- [Educational resources](#educational-resources)
+
 
 ## Goals
 
