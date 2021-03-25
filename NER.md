@@ -11,6 +11,9 @@
 ## <sup>ToC</sup>
 - [Goals](#goals)
 - [Educational resources](#educational-resources)
+- [Educational resources](#educational-resources)
+- [Other resources](#other-resources)
+- [Implementations](#Implementations)
 
 ***
 
