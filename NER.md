@@ -38,7 +38,7 @@ Real world applications of NER in libraries are:
 - *text analytics use case*: digital humanities, quantitative analysis, etc.
 
 
-## Educational resources
+## Tutorial
 
 Recognition and categorisation of named entities make use of morphological, lexical or contextual features through rules, gazetters and other linguistic resources. In real-life systems, these kind of clues are never totally reliable (in particular for ocerised text) and statistical models are needed.
 
