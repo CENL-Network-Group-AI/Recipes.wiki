@@ -104,13 +104,38 @@ Stanford NER has been used for applying NER to heritage newspapers during the Eu
 
 It outputs an annotated text (inline IOB or inline XML formats) with 3 named entity categories (Person, Location, Organization).
 
+```sh
+Le naufrage du Titanic constitue bien la
+plus effroyable catastrophe maritime que
+l'on ait eu à enregistrer jusqu'à présent.
+Après les angoisses suscitées par les pre-
+mières dépêches annonçant l'accident, on
+s'était remis à espérer. Les dépêches de
+<I-LIEU>New-York</I-LIEU>, d'Halifax et de <I-LIEU>Montréa</I-LIEU>
+avaient en partie dissipé Jes terribles ap-
+préhensions qui avaient d'abord étreint
+tous les coeurs. Les divers télégrammes af-
+finnaieni, en effet, que les passagers et l'é-
+quipage étaient saufs. Hélas ! il n'en était
+rien ! La dernière dépêche que nous avons
+publiée hier venait, d'ailleurs, raviver les
+craintes. Elle disait que le paquebot avait
+sombré sur le lieu même de l'accident,
+alors) quj'un télégramme précédent avait
+annoncé que le Titanic faisait route par ses
+propres moyens vers <I-LIEU>Halifax</I-LIEU>.
+```
+
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [post blog](https://www.depends-on-the-definition.com/named-entity-recognition-conditional-random-fields-python/) demonstrates how to use the CRF implementation provided by the sklearn Python package.
 
 
+#### Distributional semantics 
 
-#### Deep learning (neural networks)
+Rule-based and statistical NLP methods consider words as atomic symbols. On the contrary, distributional semantics try to  quantifying and categorizing semantic similarities between linguistic items based on their distributional properties in very large samples of language data. The underlying idea of distributional semantics can be summed up in this hypothesis: linguistic items with similar distributions have similar meanings. Capturing these distributional characteristics and using them for practical application to measure similarity between words, phrases, or documents can be done with a variety of techniques, from the vector space model which results in very sparse vector space of high dimensionality, to word embedding techniques. 
 
-Rule-based and statistical NLP methods consider words as atomic symbols. 
+Word embeddings are a perfect input for numeric ML methods. its applicability as an input layer for neurally inspired deep learning models.
+
+####  Deep learning (neural networks)
 
 tbc
 
