@@ -130,15 +130,25 @@ Line</I-ORG>, J.-B. <I-PERS>Thayer</I-PERS>, président du
 
 Rule-based and statistical NLP methods consider words as atomic symbols. On the contrary, distributional semantics try to  quantifying and categorizing semantic similarities between linguistic items based on their distributional properties in very large corpora of language data. The underlying idea of distributional semantics can be summed up in this hypothesis: linguistic items with similar distributions have similar meanings. 
 
-Capturing these distributional characteristics and using them for practical application to measure similarity between words, phrases, or documents can be done with a variety of techniques, from the vector space model (each word is represented by a vector, whose dimension corresponds to the size of the vocabulary) which results in very sparse vector space of high dimensionality, to word embedding techniques, which are a perfect input for numeric machine learning methods. 
+![Hands-on](http://vectors.nlpl.eu/explore/embeddings/en/associates/) This web demo lets you submit a word and get its nearest semantic associates. Semantic similarity between words is calculated as a distance (cosine similarity) between their corresponding vectors. We can see that this similarity reflects both syntactic and semantic similarity.
+
+Capturing these distributional characteristics and using them for practical application (like word prediction, survey analysis, recommendation, etc.) to measure similarity between words, phrases, or documents can be done with a variety of techniques, from the vector space model (each word is represented by a vector, whose dimension corresponds to the size of the vocabulary) which results in very sparse vector space of high dimensionality, to word embedding techniques, which are a perfect input for numeric machine learning methods. 
 
 Up-to-date word embedding techniques rely on a neural network architecture instead of more probabilistic and algebraic models.
+word2vec (2013) is the most successful example of this approach. 
 
-Word2vec i
+![Hands-on](https://jalammar.github.io/illustrated-word2vec/)(This resource visually explains the underlying concepts and the way word embeddings are trained from text data)
+
+![Hands-on](https://remykarem.github.io/word2vec-demo/) This word2vec demo trains word embeddings in the browser, given an input text. 
+
+In certain applications like NER, it is needed to have vector representation of larger pieces of text. The training process must be adapted.
+
+**Pro/Cons**:
+- word2vec (and other similar approaches like GloVe or FastText) develops a unique representation for each word (by making a synthesis of its different possible contexts), which means polysemy and homonymy are not handled properly. Moderns approaches produce a representation of each word in its particular context in the sentence (such as ELMo, BERT, GPT).
+- word2vec is vocabulary based. Most of the recent methods deal with frequent sequences of characters, which allows them to represent also "out of vocabulary" words (for which no representation has been previously learned) by combining representations of parts of these words.
 
 ####  Deep learning (neural networks)
 
-its applicability as an input layer for neurally inspired deep learning models.
 
 tbc
 
