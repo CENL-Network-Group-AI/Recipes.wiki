@@ -134,6 +134,7 @@ Capturing these distributional characteristics and using them for practical appl
 
 Up-to-date word embedding techniques rely on a neural network architecture instead of more probabilistic and algebraic models.
 
+Word2vec i
 
 ####  Deep learning (neural networks)
 
@@ -173,13 +174,18 @@ tbc
   - post blog: [Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)
   - (extensive) NER tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
 - A serie of blog posts on [practical NER](https://www.depends-on-the-definition.com/tags/named-entity-recognition/)
+- [Resources for named entities](https://damien.nouvels.net/resourcesen/) (datasets and more)
+- [Datasets](https://github.com/juand-r/entity-recognition-datasets)
+- [IOB format](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
 - Conditional Random Fields:
   - Introduction to CRF: [EN](https://arxiv.org/abs/1011.4088); [FR](http://clement.chatelain.free.fr/docs/crf.pdf)
   - Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. [Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling](http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf). Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. 
   - [CRF-NER with Python](https://www.depends-on-the-definition.com/named-entity-recognition-conditional-random-fields-python/)
-- [Resources for named entities](https://damien.nouvels.net/resourcesen/) (datasets and more)
-- https://github.com/juand-r/entity-recognition-datasets
-- [IOB format](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
+- wor2vec
+  - [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/abs/1301.3781) by Mikolov et. al
+  - [Sequence Models in Machine Learning Course](https://www.coursera.org/learn/nlp-sequence-models), Andrew Ng, on Coursera
+
+
 
 
 ## Implementations 
