@@ -49,6 +49,7 @@ The following sections expose a variety of approaches and techniques for NER.
 Commercial AI or NLP platforms on-line demos can give a broad sense of what NER is when applied to heritage textual documents: 
 - [Google Cloud Natural Language](https://cloud.google.com/natural-language?hl=en)
 - [AllenNLP](https://demo.allennlp.org/named-entity-recognition/named-entity-recognition) (Python open source library)
+- [SparkNLP](https://demo.johnsnowlabs.com/public/NER_EN/)
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png)
 Text samples (e.g. taken from the [New York Herald](https://gallica.bnf.fr/ark:/12148/bpt6k41282831.texteImage)) can be copy/paste to the demos. The following illustration shows an AllenNLP NER model applied to a paragraph of text.
@@ -72,7 +73,7 @@ Some NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
 - [NOOJ](http://www.nooj-association.org) (Java app)
 - [Unitex/GramLab](https://unitexgramlab.org/fr (IDE)
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) The impresso NER tutorial includes a hand-on session on a [rule-based](https://github.com/impresso/named-entity-tutorial-dh2019/tree/master/rule-based) system and its gazetteers component.
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) The impresso NER tutorial includes a hand-on session on a [rule-based](https://github.com/impresso/named-entity-tutorial-dh2019/blob/master/notebooks/1_Rule-based-NER.ipynb) system and its gazetteers component.
  
 **Rule-based Pro/Cons**:  Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...), which can be very time consuming. These resources are used for development and evaluation. *Developer is in control of the overall annotation pipeline.*
 
@@ -87,16 +88,18 @@ statistical model, and learning algorithm.
 
 **Machine learning Pro/Cons**: Tools are language-independent and the annotation task does not require skilled linguists. But statistical NER typically requires a large amount of manually annotated training data. *Annotated data is in control*.
 
-
+The next sections introduce various machine learning-based NER. 
+ 
 #### CRF (Conditional Random Fields)
 
-Conditional random field (CRF) are a class of statistical modeling method used for structured prediction. A CRF model can take context into account and consider "neighboring" samples, an essential feature for text processing and particularly for NER, which can be cast as a sequence labeling problem. For natural language processing, linear chain CRFs are popular, which implement sequential dependencies in the predictions. Introductions to Conditional Random Field are quoted in the resources section.
+Conditional random field (CRF) are a class of statistical modeling method used for structured prediction (introduction to Conditional Random Field are quoted in the resources section). A CRF model can take context into account and consider "neighboring" samples, an essential feature for text processing and particularly for NER, which can be cast as a sequence labeling problem. For natural language processing, linear chain CRFs are popular, which implement sequential dependencies in the predictions. Skip-chain CRF, another variant, can handle long-distance dependency between the text flow.
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) [Stanford NLP Group's named entity recognizer](https://nlp.stanford.edu/software/CRF-NER.html) is an implementation of linear chain CRF sequence models. Stanford NER is available for download and the package includes components for command-line invocation, running as a server and a Java API. It can also be tested [on line](http://nlp.stanford.edu:8080/ner/).
 
 ![Stanford NER](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/stanford.png)
 
-Stanford NER has been used for applying NER to heritage newspapers during the Europeana Newspapers project. Annotated datasets (IOB format) for a variety of languages can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A model for French, trained on 200 chunks of 1,000 words each extracted from newspapers (1870-1945) is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers). After downloading the EN-Stanford.zip archive, open a terminal and launch the Java annotator:
+Stanford NER has been used for applying NER to heritage newspapers during the Europeana Newspapers project. Annotated datasets (IOB format) for a variety of languages can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A model for French, trained on 200 chunks of 1,000 words each extracted from newspapers (1870-1945) is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers). A classical beginning-inside outside (BIO) encoding format is used to distinguish multiple adjacent instances
+of the same type of named entity and a named entity spanning multiple words. After downloading the EN-Stanford.zip archive, open a terminal and launch the Java annotator:
 
 ```sh
 > java -mx500m -cp stanford-ner.jar edu.stanford.nlp.ie.crf.CRFClassifier -loadClassifier BnF.ner-model.ser.gz -outputFormat inlineXML -textFile sample.txt 
@@ -125,6 +128,14 @@ Line</I-ORG>, J.-B. <I-PERS>Thayer</I-PERS>, président du
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [post blog](https://www.depends-on-the-definition.com/named-entity-recognition-conditional-random-fields-python/) demonstrates how to use the CRF implementation provided by the sklearn Python package.
 
+**Pro/Cons**: 
+- CRF has higher accuracy than other classical methods (Hidden Markov model, MaxEnt).
+– Training and inference can be slow.
+- CRF, like all supervised training methods, requires data that has been annotated for a specific task. 
+Enhancing supervised methods with unsupervised text representations can ameliorate this
+issue. These representations can be trained on large unannotated corpora and can learn implicit
+semantic and syntactic information.
+
 
 #### Distributional semantics 
 
@@ -134,16 +145,18 @@ Rule-based and statistical NLP methods consider words as atomic symbols. On the 
 
 Capturing these distributional characteristics and using them for practical application (like word prediction, survey analysis, recommendation, etc.) to measure similarity between words, phrases, or documents can be done with a variety of techniques, from the vector space model (each word is represented by a vector, whose dimension corresponds to the size of the vocabulary) which results in very sparse vector space of high dimensionality, to word embedding techniques, which are a perfect input for numeric machine learning methods. 
 
-Up-to-date word embedding techniques rely on a neural network architecture instead of more probabilistic and algebraic models.
-word2vec (2013) is the most successful example of this approach. 
+Word embedding techniques rely on a variety of approaches, neural network inspired, probabilistic, algebraic.
+word2vec (2013) is the most successful example of word embeddings. 
 
 ![Hands-on](https://jalammar.github.io/illustrated-word2vec/)(This resource visually explains the underlying concepts and the way word embeddings are trained from text data)
 
 ![Hands-on](https://remykarem.github.io/word2vec-demo/) This word2vec demo trains word embeddings in the browser, given an input text. 
 
-In certain applications like NER, it is needed to have vector representation of larger pieces of text. The training process must be adapted.
+For a NER task, the hypothesis is made that word vectors belonging to the same NE category occur in close vicinity in the vector space of the word embeddings. Applying a classification approach on the vectors of words learns a decision boundary between the NER classes. 
+
 
 **Pro/Cons**:
+- Pre-trained word embeddings can be used in NLP tasks that use small amounts of labeled data.
 - word2vec (and other similar approaches like GloVe or FastText) develops a unique representation for each word (by making a synthesis of its different possible contexts), which means polysemy and homonymy are not handled properly. Moderns approaches produce a representation of each word in its particular context in the sentence (such as ELMo, BERT, GPT).
 - word2vec is vocabulary based. Most of the recent methods deal with frequent sequences of characters, which allows them to represent also "out of vocabulary" words (for which no representation has been previously learned) by combining representations of parts of these words.
 
