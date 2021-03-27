@@ -141,16 +141,16 @@ semantic and syntactic information.
 
 Rule-based and statistical NLP methods consider words as atomic symbols. On the contrary, distributional semantics try to  quantifying and categorizing semantic similarities between linguistic items based on their distributional properties in very large corpora of language data. The underlying idea of distributional semantics can be summed up in this hypothesis: linguistic items with similar distributions have similar meanings. 
 
-![Hands-on](http://vectors.nlpl.eu/explore/embeddings/en/associates/) This web demo lets you submit a word and get its nearest semantic associates. Semantic similarity between words is calculated as a distance (cosine similarity) between their corresponding vectors. We can see that this similarity reflects both syntactic and semantic similarity.
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [web demo](http://vectors.nlpl.eu/explore/embeddings/en/associates/) lets you submit a word and get its nearest semantic associates. Semantic similarity between words is calculated as a distance (cosine similarity) between their corresponding vectors. We can see that this similarity reflects both syntactic and semantic similarity.
 
 Capturing these distributional characteristics and using them for practical application (like word prediction, survey analysis, recommendation, etc.) to measure similarity between words, phrases, or documents can be done with a variety of techniques, from the vector space model (each word is represented by a vector, whose dimension corresponds to the size of the vocabulary) which results in very sparse vector space of high dimensionality, to word embedding techniques, which are a perfect input for numeric machine learning methods. 
 
 Word embedding techniques rely on a variety of approaches, neural network inspired, probabilistic, algebraic.
 word2vec (2013) is the most successful example of word embeddings. 
 
-![Hands-on](https://jalammar.github.io/illustrated-word2vec/)(This resource visually explains the underlying concepts and the way word embeddings are trained from text data)
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png)(This [resource](https://jalammar.github.io/illustrated-word2vec/) visually explains the underlying concepts and the way word embeddings are trained from text data)
 
-![Hands-on](https://remykarem.github.io/word2vec-demo/) This word2vec demo trains word embeddings in the browser, given an input text. 
+![Hands-on](https://jalammar.github.io/illustrated-word2vec/) This [word2vec demo](https://remykarem.github.io/word2vec-demo/) trains word embeddings in the browser, given an input text. 
 
 For a NER task, the hypothesis is made that word vectors belonging to the same NE category occur in close vicinity in the vector space of the word embeddings. Applying a classification approach on the vectors of words learns a decision boundary between the NER classes. 
 
