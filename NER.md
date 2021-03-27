@@ -150,7 +150,7 @@ Capturing these distributional characteristics and using them for practical appl
 Word embedding techniques rely on a variety of approaches, neural network inspired, probabilistic, algebraic.
 word2vec (2013) is the most successful example of word embeddings. 
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png)(This [resource](https://jalammar.github.io/illustrated-word2vec/) visually explains the underlying concepts and the way word embeddings are trained from text data)
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [resource](https://jalammar.github.io/illustrated-word2vec/) visually explains the underlying concepts and the way word embeddings are trained from text data.
 
 ![Hands-on](https://jalammar.github.io/illustrated-word2vec/) This [word2vec demo](https://remykarem.github.io/word2vec-demo/) trains word embeddings in the browser, given an input text. 
 
