@@ -75,7 +75,7 @@ Some NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) The impresso NER tutorial includes a hand-on session on a [rule-based](https://github.com/impresso/named-entity-tutorial-dh2019/blob/master/notebooks/1_Rule-based-NER.ipynb) system and its gazetteers component.
  
-**Rule-based Pro/Cons**:  Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...), which can be very time consuming. These resources are used for development and evaluation. *Developer is in control of the overall annotation pipeline.*
+_Pro/Cons_:  Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...), which can be very time consuming. These resources are used for development and evaluation. *Developer is in control of the overall annotation pipeline.*
 
 
 ### Machine learning (statistical models)
