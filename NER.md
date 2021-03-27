@@ -128,7 +128,7 @@ Line</I-ORG>, J.-B. <I-PERS>Thayer</I-PERS>, président du
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [post blog](https://www.depends-on-the-definition.com/named-entity-recognition-conditional-random-fields-python/) demonstrates how to use the CRF implementation provided by the sklearn Python package.
 
-**Pro/Cons**: 
+_Pro/Cons_: 
 - CRF has higher accuracy than other classical methods (Hidden Markov model, MaxEnt).
 – Training and inference can be slow.
 - CRF, like all supervised training methods, requires data that has been annotated for a specific task. 
@@ -157,7 +157,7 @@ word2vec (2013) is the most successful example of word embeddings.
 For a NER task, the hypothesis is made that word vectors belonging to the same NE category occur in close vicinity in the vector space of the word embeddings. Applying a classification approach on the vectors of words learns a decision boundary between the NER classes. 
 
 
-**Pro/Cons**:
+_Pro/Cons_:
 - Pre-trained word embeddings can be used in NLP tasks that use small amounts of labeled data.
 - word2vec (and other similar approaches like GloVe or FastText) develops a unique representation for each word (by making a synthesis of its different possible contexts), which means polysemy and homonymy are not handled properly. Moderns approaches produce a representation of each word in its particular context in the sentence (such as ELMo, BERT, GPT).
 - word2vec is vocabulary based. Most of the recent methods deal with frequent sequences of characters, which allows them to represent also "out of vocabulary" words (for which no representation has been previously learned) by combining representations of parts of these words.
