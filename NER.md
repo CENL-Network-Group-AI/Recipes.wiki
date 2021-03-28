@@ -181,6 +181,7 @@ _Pro/Cons_:
 
 #### Language models 
 
+tbc
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) AllenNLP platform makes available pretrained models like the Fine Grained Named Entity Recognition tagger: "This model identifies a broad range of 16 semantic types in the input text. It is a reimplementation of Lample (2016) and uses a bi-LSTM with a CRF layer, character embeddings and ELMo embeddings"). The Model Usage tab from the [AllenNLP NER demo page](https://demo.allennlp.org/named-entity-recognition/fine-grained-ner) shows how to proceed. See also this [tutorial](https://docs.allennlp.org/v1.0.0rc3/tutorials/getting_started/using_pretrained_models/).
 
@@ -212,7 +213,7 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
 - wor2vec
   - [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/abs/1301.3781) by Mikolov et. al
   - [Sequence Models in Machine Learning Course](https://www.coursera.org/learn/nlp-sequence-models), Andrew Ng, on Coursera
-- [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) evaluation campaign for English, German and French languages.
+- [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) evaluation campaign for English, German and French languages. Noisy OCR has a strong impact on performances.
 
 ## Implementations 
 - NER for information retrieval:
