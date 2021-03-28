@@ -166,7 +166,7 @@ _Pro/Cons_:
 
 Convolutional network based models have been proposed since 2011 to tackle sequence tagging problems like named entity recognition. 
 Neural nets enable an effective representation learning and they have full access to contextual cues needed for NER.
-A variety of NN based models for sequence tagging task have succeeded each other over the years, and they are considered as the state of the art: LSTM, bidirectional LSTM (BI-LSTM), LSTM networks with a CRF layer (LSTM-CRF), bidirectional LSTM networks with a CRF layer (BI-LSTM-CRF). 
+A variety of NN based models for sequence tagging task have succeeded each other over the years, and they are considered as the [state of the art](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21): LSTM, bidirectional LSTM (BI-LSTM), LSTM networks with a CRF layer (LSTM-CRF), bidirectional LSTM networks with a CRF layer (BI-LSTM-CRF). 
 
 For a NER task, the network learns to output the most probable NER tags sequence.
 
