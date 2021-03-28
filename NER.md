@@ -162,37 +162,39 @@ _Pro/Cons_:
 - word2vec (and other similar approaches like GloVe or FastText) develops a unique representation for each word (by making a synthesis of its different possible contexts), which means polysemy and homonymy are not handled properly. Moderns approaches produce a representation of each word in its particular context in the sentence (such as ELMo, BERT, GPT).
 - word2vec is vocabulary based. Most of the recent methods deal with frequent sequences of characters, which allows them to represent also "out of vocabulary" words (for which no representation has been previously learned) by combining representations of parts of these words.
 
-####  Deep learning (neural networks)
+####  Deep learning approaches 
+
+Convolutional network based models have been proposed since 2011 to tackle sequence tagging problems like named entity recognition. 
+Neural nets enable an effective representation learning and they have full access to contextual cues needed for NER.
+A variety of NN based models for sequence tagging task have succeeded each other over the years, and they are considered as the state of the art: LSTM, bidirectional LSTM (BI-LSTM), LSTM networks with a CRF layer (LSTM-CRF), bidirectional LSTM networks with a CRF layer (BI-LSTM-CRF). 
+
+For a NER task, the network learns to output the most probable NER tags sequence.
+
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) [Sequence tagging with neural networks using Python](https://www.depends-on-the-definition.com/guide-sequence-tagging-neural-networks-python/)
 
 
-tbc
+_Pro/Cons_:
+- Character and word embeddings trained on large text corpora contain a lot of morphological and lexical information
+- Explicit feature engineering can be reduced to a minimum
+- Relatively small amounts of task-specific annotation data give good performance
+
+#### Language models 
+
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) AllenNLP platform makes available pretrained models like the Fine Grained Named Entity Recognition tagger: "This model identifies a broad range of 16 semantic types in the input text. It is a reimplementation of Lample (2016) and uses a bi-LSTM with a CRF layer, character embeddings and ELMo embeddings"). The Model Usage tab from the [AllenNLP NER demo page](https://demo.allennlp.org/named-entity-recognition/fine-grained-ner) shows how to proceed. See also this [tutorial](https://docs.allennlp.org/v1.0.0rc3/tutorials/getting_started/using_pretrained_models/).
 
-A basic Python script ([AllenNLP](https://github.com/CENL-Network-Group-AI/Recipes/tree/master/NER/AllenNLP) folder) applied the CRF model to a sample of the New York Herald:
+A basic Python script ([AllenNLP](https://github.com/CENL-Network-Group-AI/Recipes/tree/master/NER/AllenNLP) folder) applied the model to a sample of the _New York Herald_:
 
 ```sh
 >pip3  install allennlp==2.1.0 allennlp-models==2.1.0
 >python3 AllenNLP-NER.py
 ```
-It outputs IOB annotations.
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) [Sequence tagging with neural networks using Python](https://www.depends-on-the-definition.com/guide-sequence-tagging-neural-networks-python/)
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [resource](https://www.depends-on-the-definition.com/named-entity-recognition-with-bert/) shows how one can fine tune the BERT model to perform named entity recognition 
 
-See also impresso, NewsEye projects
+See also how a language model for [Swedish](https://github.com/Kungbib/swedish-bert-models) is first build and then used for classical NLP task like POS tagging and named entity recognition.
 
 
-#### Language models 
-
-tbc
-
-See the [Swedish use case](https://github.com/Kungbib/swedish-bert-models) (Using a BERT model)
-
-See also: https://www.depends-on-the-definition.com/named-entity-recognition-with-bert/
-
-### Semisupervised approaches 
-
-tbc
 
 ## Other resources 
 - impresso project:
