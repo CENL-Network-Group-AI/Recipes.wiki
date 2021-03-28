@@ -211,7 +211,7 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
 - wor2vec
   - [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/abs/1301.3781) by Mikolov et. al
   - [Sequence Models in Machine Learning Course](https://www.coursera.org/learn/nlp-sequence-models), Andrew Ng, on Coursera
-- [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) evaluation campaign 
+- [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) evaluation campaign for English, German and French languages.
 
 ## Implementations 
 - NER for information retrieval:
