@@ -6,7 +6,7 @@
 
 **Approaches**: rule-based, machine learning
 
-**Tools**: Stanford NER, Corleone, AllenNLP
+**Tools**: Stanford NER, Corleone, AllenNLP, Spacy, flair
 
 **Table of content**
 - [Goals](#goals)
@@ -170,8 +170,9 @@ A variety of NN based models for sequence tagging task have succeeded each other
 
 For a NER task, the network learns to output the most probable NER tags sequence.
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) [Sequence tagging with neural networks using Python](https://www.depends-on-the-definition.com/guide-sequence-tagging-neural-networks-python/)
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) [Sequence tagging with a LSTM using Python](https://www.depends-on-the-definition.com/guide-sequence-tagging-neural-networks-python/)
 
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) [impresso tutorial:  neural NER with Spacy and Flair](https://github.com/impresso/named-entity-tutorial-dh2019/tree/master/notebooks)
 
 _Pro/Cons_:
 - Character and word embeddings trained on large text corpora contain a lot of morphological and lexical information
