@@ -141,7 +141,7 @@ semantic and syntactic information.
 
 Rule-based and statistical NLP methods consider words as atomic symbols. On the contrary, distributional semantics try to  quantifying and categorizing semantic similarities between linguistic items based on their distributional properties in very large corpora of language data. The underlying idea of distributional semantics can be summed up in this hypothesis: linguistic items with similar distributions have similar meanings. 
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [web demo](http://vectors.nlpl.eu/explore/embeddings/en/associates/) lets you submit a word and get its nearest semantic associates. Semantic similarity between words is calculated as a distance (cosine similarity) between their corresponding vectors. We can see that this similarity reflects both syntactic and semantic similarity.
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) The [WebVectors demo](http://vectors.nlpl.eu/explore/embeddings/en/associates/) lets you submit a word and get its nearest semantic associates. Semantic similarity between words is calculated as a distance (cosine similarity) between their corresponding vectors. We can see that this similarity reflects both syntactic and semantic similarity.
 
 ![WebVectors](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/webvectors.png)
 
@@ -154,8 +154,9 @@ word2vec (2013) is the most successful example of word embeddings.
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [word2vec demo](https://remykarem.github.io/word2vec-demo/) trains word embeddings in the browser, given an input text. 
 
-For a NER task, the hypothesis is made that word vectors belonging to the same NE category occur in close vicinity in the vector space of the word embeddings. Applying a classification approach on the vectors of words learns a decision boundary between the NER classes. 
+For a NER task, the hypothesis is made that word vectors belonging to the same NE category occur in close vicinity in the vector space of the word embeddings. Applying a classification approach on the vectors of words learns a decision boundary between the NER classes. The next figure illustrates this hypothesis with the [WebVectors demo](http://vectors.nlpl.eu/explore/embeddings/en/visual/). Proper nouns vectors are closely clustered.
 
+![word vectors and NER](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/vectors.png)
 
 _Pro/Cons_:
 - Pre-trained word embeddings can be used in NLP tasks that use small amounts of labeled data.
@@ -170,11 +171,11 @@ A variety of NN based models for sequence tagging task have succeeded each other
 
 In a NLP context, to understand a sentence we need to process the data in a given sequence, interpreting each word in the context of the words that have come before it.  RNN support processing of sequential data by the addition of a loop. This loop allows the network to step through sequential input data whilst persisting the state of nodes in the hidden layer between steps.
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/rnn1.png)
+![RNN](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/rnn1.png)
 
 RNN maintain a memory based on history information using a hidden layer or specially designed cells, which enables the model to predict the current output conditioned on long distance features.
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/rnn2.png)
+![RNN memory](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/rnn2.png)
 
 For a NER task, the network learns to output the most probable NER tags sequence. Its input layer represents features (one-hot-encoding for word feature like in the figure bellow or dense vector features). The input layer has the same dimensionality as feature size. Its output layer represents a probability distribution over named entity categories labels (it has the same dimensionality as size of NE categories).
 
