@@ -227,7 +227,7 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
 - [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) evaluation campaign for English, German and French languages. Noisy OCR has a strong impact on performances.
 
 ## Implementations 
-- NER for information retrieval:
+- NER for information retrieval on OCRed content:
   - [Retronews](https://www.retronews.fr/)
   - [impresso App](https://impresso-project.ch/theapp/about/)
   - [NewsEye demonstrator](https://platform.newseye.eu/)
