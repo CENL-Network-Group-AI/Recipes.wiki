@@ -166,7 +166,7 @@ _Pro/Cons_:
 
 Recurrent neural (RNN) network based models have been proposed to tackle sequence tagging problems like named entity recognition. 
 Neural nets enable an effective representation learning and they have full access to contextual cues needed for NER.
-A variety of NN based models for sequence tagging task have succeeded each other over the years, and they are considered as the [state of the art](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21): LSTM, bidirectional LSTM (BI-LSTM), LSTM networks with a CRF layer (LSTM-CRF), bidirectional LSTM networks with a CRF layer (BI-LSTM-CRF). Check out this [article](https://arxiv.org/pdf/1508.01991v1.pdf) for an introduction to these different architectures or [this one](https://www.diva-portal.org/smash/get/diva2:1394892/FULLTEXT01.pdf) for the theoretical background.
+A variety of NN based models for sequence tagging task have succeeded each other over the years, and they are considered as the [state of the art](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21): LSTM, bidirectional LSTM (BI-LSTM), LSTM networks with a CRF layer (LSTM-CRF), bidirectional LSTM networks with a CRF layer (BI-LSTM-CRF). Check out this [article](https://arxiv.org/pdf/1508.01991v1.pdf) for an introduction to these different architectures or [this one](https://www.diva-portal.org/smash/get/diva2:1394892/FULLTEXT01.pdf) for the theoretical background. On LSTM architecture, read this [post blog](http://colah.github.io/posts/2015-08-Understanding-LSTMs/).
 
 In a NLP context, to understand a sentence we need to process the data in a given sequence, interpreting each word in the context of the words that have come before it. A recurrent neural networks maintains a memory based on history information (using a hidden layer or , which enables the model to predict the current output conditioned on long distance features. RNN support processing of sequential data by the addition of a loop. This loop allows the network to step through sequential input data whilst persisting the state of nodes in the hidden layer between steps
 
@@ -216,9 +216,10 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
   - Introduction to CRF: [EN](https://arxiv.org/abs/1011.4088); [FR](http://clement.chatelain.free.fr/docs/crf.pdf)
   - Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. [Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling](http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf). Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. 
   - [CRF-NER with Python](https://www.depends-on-the-definition.com/named-entity-recognition-conditional-random-fields-python/)
-- wor2vec
+- wor2vec:
   - [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/abs/1301.3781) by Mikolov et. al
   - [Sequence Models in Machine Learning Course](https://www.coursera.org/learn/nlp-sequence-models), Andrew Ng, on Coursera
+- [Explaining Recurrent Neural Networks(https://www.bouvet.no/bouvet-deler/explaining-recurrent-neural-networks)
 - [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) evaluation campaign for English, German and French languages. Noisy OCR has a strong impact on performances.
 
 ## Implementations 
