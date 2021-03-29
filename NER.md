@@ -230,6 +230,7 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
 - NER for information retrieval:
   - [Retronews](https://www.retronews.fr/)
   - [impresso App](https://impresso-project.ch/theapp/about/)
+  - [NewsEye demonstrator](https://platform.newseye.eu/)
 - NER for automatic metadata generation:
   - [The European Holocaust Research Infrastructure project](https://blog.ehri-project.eu/2018/08/27/named-entity-recognition/) (EHRI)
 - Anonymization/pseudonimisation:
