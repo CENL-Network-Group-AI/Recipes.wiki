@@ -6,7 +6,7 @@
 
 **Approaches**: rule-based, machine learning
 
-**Tools**: Stanford NER, Corleone, AllenNLP, Spacy, flair
+**Tools**: Stanford NER, Corleone, AllenNLP, Spacy, flair, BERT
 
 **Table of content**
 - [Goals](#goals)
