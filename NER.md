@@ -98,7 +98,7 @@ Conditional random field (CRF) are a class of statistical modeling method used f
 
 ![Stanford NER](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/stanford.png)
 
-Stanford NER has been used for applying NER to heritage newspapers during the Europeana Newspapers project. Annotated datasets (IOB format) for a variety of languages can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A model for French, trained on 200 chunks of 1,000 words each extracted from newspapers (1870-1945) is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers). A classical beginning-inside outside (BIO) encoding format is used to distinguish multiple adjacent instances
+Stanford NER has been used for applying NER to heritage newspapers during the [Europeana Newspapers project](https://www.ifla.org/files/assets/newspapers/Geneva_2014/s6-neudecker_faber_wilms-en.pdf). Annotated datasets (IOB format) for a variety of languages can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A model for French, trained on 200 chunks of 1,000 words each extracted from newspapers (1870-1945) is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers). A classical beginning-inside outside (BIO) encoding format is used to distinguish multiple adjacent instances
 of the same type of named entity and a named entity spanning multiple words. After downloading the EN-Stanford.zip archive, open a terminal and launch the Java annotator:
 
 ```sh
