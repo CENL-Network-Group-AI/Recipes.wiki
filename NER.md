@@ -164,11 +164,17 @@ _Pro/Cons_:
 
 ####  Deep learning approaches 
 
-Convolutional network based models have been proposed since 2011 to tackle sequence tagging problems like named entity recognition. 
+Recurrent neural (RNN) network based models have been proposed to tackle sequence tagging problems like named entity recognition. 
 Neural nets enable an effective representation learning and they have full access to contextual cues needed for NER.
-A variety of NN based models for sequence tagging task have succeeded each other over the years, and they are considered as the [state of the art](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21): LSTM, bidirectional LSTM (BI-LSTM), LSTM networks with a CRF layer (LSTM-CRF), bidirectional LSTM networks with a CRF layer (BI-LSTM-CRF). 
+A variety of NN based models for sequence tagging task have succeeded each other over the years, and they are considered as the [state of the art](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21): LSTM, bidirectional LSTM (BI-LSTM), LSTM networks with a CRF layer (LSTM-CRF), bidirectional LSTM networks with a CRF layer (BI-LSTM-CRF). Check out this [article](https://arxiv.org/pdf/1508.01991v1.pdf) for an introduction to these different architectures or [this one](https://www.diva-portal.org/smash/get/diva2:1394892/FULLTEXT01.pdf) for the theoretical background.
 
-For a NER task, the network learns to output the most probable NER tags sequence.
+In a NLP context, to understand a sentence we need to process the data in a given sequence, interpreting each word in the context of the words that have come before it. A recurrent neural networks maintains a memory based on history information (using a hidden layer or , which enables the model to predict the current output conditioned on long distance features. RNN support processing of sequential data by the addition of a loop. This loop allows the network to step through sequential input data whilst persisting the state of nodes in the hidden layer between steps
+
+For a NER task, the network learns to output the most probable NER tags sequence. Its input layer represents features (one-hot-encoding for word feature like in the figure bellow or dense vector features). The input layer has the same dimensionality as feature size. Its output layer represents a probability distribution over named entity categories labels (it has the same dimensionality as size of NE categories).
+
+
+
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png)
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) [Sequence tagging with a LSTM using Python](https://www.depends-on-the-definition.com/guide-sequence-tagging-neural-networks-python/)
 
