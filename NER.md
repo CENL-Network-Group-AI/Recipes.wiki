@@ -217,8 +217,7 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
 - impresso project:
   - post blog: [Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)
   - (extensive) NER tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
-
-- Resources on NER
+- Resources on NER:
   - A serie of blog posts on [practical NER](https://www.depends-on-the-definition.com/tags/named-entity-recognition/)
   - [Resources for named entities](https://damien.nouvels.net/resourcesen/) (datasets and more) and the [related paper](https://www.aclweb.org/anthology/L16-1534/)
   - [Datasets](https://github.com/juand-r/entity-recognition-datasets)
@@ -231,9 +230,9 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
 - word2vec:
   - [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/abs/1301.3781) by Mikolov et. al
   - [Sequence Models in Machine Learning Course](https://www.coursera.org/learn/nlp-sequence-models), Andrew Ng, on Coursera
-- Neural Networks
-  - [Explaining Recurrent Neural Networks(https://www.bouvet.no/bouvet-deler/explaining-recurrent-neural-networks)
-  -  [Speech and Language Processing, Dan Jurafsky and James H. Martin](https://web.stanford.edu/~jurafsky/slp3/), Chapter 9
+- Neural Networks:
+  - [Explaining Recurrent Neural Networks](https://www.bouvet.no/bouvet-deler/explaining-recurrent-neural-networks)
+  - [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/), Dan Jurafsky and James H. Martin, Chapter 9
 
 
 ## Implementations 
