@@ -136,7 +136,7 @@ _Pro/Cons_:
 - CRF has higher accuracy than other classical methods (Hidden Markov model, MaxEnt).
 – Training and inference can be slow.
 - CRF, like all supervised training methods, requires data that has been annotated for a specific task. 
-Enhancing supervised methods with unsupervised text representations can ameliorate this
+Enhancing supervised methods with unsupervised text representations can alleviate this
 issue. These representations can be trained on large unannotated corpora and can learn implicit
 semantic and syntactic information.
 
@@ -230,6 +230,7 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
   - [Sequence Models in Machine Learning Course](https://www.coursera.org/learn/nlp-sequence-models), Andrew Ng, on Coursera
 - [Explaining Recurrent Neural Networks(https://www.bouvet.no/bouvet-deler/explaining-recurrent-neural-networks)
 - [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) evaluation campaign for English, German and French languages. Noisy OCR has a strong impact on performances.
+-  § of deep learning approaches, an additional one could be the Chapter 9 of the SLP “bible": https://web.stanford.edu/~jurafsky/slp3/ (third edition in progress)
 
 ## Implementations 
 - NER for information retrieval on OCRed content:
