@@ -181,7 +181,7 @@ RNN maintain a memory based on history information using a hidden layer or speci
 
 ![RNN memory](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/rnn2.png)
 
-For a NER task, the network learns to output the most probable NER tags sequence. Its input layer represents features (one-hot-encoding for word feature like in the figure bellow or dense vector features). The input layer has the same dimensionality as feature size. Its output layer represents a probability distribution over named entity categories labels (it has the same dimensionality as size of NE categories).
+For a NER task, the network learns to output the most probable NER tags sequence. Its input layer represents features (one-hot-encoding for word feature or dense vector features). The input layer has the same dimensionality as feature size. Its output layer represents a probability distribution over named entity categories labels (it has the same dimensionality as size of NE categories).
 
 
 
