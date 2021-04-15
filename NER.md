@@ -207,7 +207,7 @@ A basic Python script ([AllenNLP](https://github.com/CENL-Network-Group-AI/Recip
 >python3 AllenNLP-NER.py
 ```
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [resource](https://www.depends-on-the-definition.com/named-entity-recognition-with-bert/) shows how one can fine tune the BERT model to perform named entity recognition 
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [resource](https://www.depends-on-the-definition.com/named-entity-recognition-with-bert/) shows how one can fine-tune the BERT model to perform named entity recognition 
 
 See also how a language model for [Swedish](https://github.com/Kungbib/swedish-bert-models) is first built and then used for classical NLP task like POS tagging and named entity recognition.
 
@@ -218,7 +218,7 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
   - post blog: [Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)
   - (extensive) NER tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
 - A serie of blog posts on [practical NER](https://www.depends-on-the-definition.com/tags/named-entity-recognition/)
-- [Resources for named entities](https://damien.nouvels.net/resourcesen/) (datasets and more)
+- [Resources for named entities](https://damien.nouvels.net/resourcesen/) (datasets and more) and the [related paper](https://www.aclweb.org/anthology/L16-1534/)
 - [Datasets](https://github.com/juand-r/entity-recognition-datasets)
 - [BIO tagging scheme](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
 - Conditional Random Fields:
