@@ -225,11 +225,11 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
   - Introduction to CRF: [EN](https://arxiv.org/abs/1011.4088); [FR](http://clement.chatelain.free.fr/docs/crf.pdf)
   - Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. [Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling](http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf). Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. 
   - [CRF-NER with Python](https://www.depends-on-the-definition.com/named-entity-recognition-conditional-random-fields-python/)
-- wor2vec:
+- word2vec:
   - [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/abs/1301.3781) by Mikolov et. al
   - [Sequence Models in Machine Learning Course](https://www.coursera.org/learn/nlp-sequence-models), Andrew Ng, on Coursera
 - [Explaining Recurrent Neural Networks(https://www.bouvet.no/bouvet-deler/explaining-recurrent-neural-networks)
-- [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) evaluation campaign for English, German and French languages. Noisy OCR has a strong impact on performances.
+- [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) (or the [CEUR extended version](https://infoscience.epfl.ch/record/281054)) evaluation campaign for English, German and French languages. Noisy OCR has a strong impact on performances.
 
 
 ## Implementations 
