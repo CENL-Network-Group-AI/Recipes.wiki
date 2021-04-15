@@ -196,7 +196,13 @@ _Pro/Cons_:
 
 #### Language models 
 
-tbc
+Big transformer-based language models like BERT ([Devlin et al., 2019](https://www.aclweb.org/anthology/N19-1423/)) have become increasingly popular in NLP due to their high performance. They are based on the principle of transfer learning: in the self-supervised pre-training phase they learn general language properties from large amounts of text, which can then be applied to specific downstream tasks through fine-tuning.  
+
+Pre-training a big transformer model is rather resource intensive: it requires many GB of text data and gpu-accelerated machines. Fortunately, a lot of pre-trained models of different flavors can be freely downloaded from the [Huggingface repository](https://huggingface.co/models) and fine-tuned for your particular needs. Fine-tuning does not require as many computational resources as pre-training but it does require an annotated dataset for the task at hand.  
+
+In order to fine-tune a language model for NER, an annotated NER dataset is required. Open source datasets are available for most major languages, but the quality does vary. Annotating a new dataset or supplementing an existing one might be necessary to have full control of the type of entities that are recognized.
+As an example, in a library contest it might be of particular interest to have a model that can accurately recognize works of art and publishers. In order to do this, additional material migh have to be annotated and added to the model fine-tuning step."
+
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) AllenNLP platform makes available pretrained models like the Fine Grained Named Entity Recognition tagger: "This model identifies a broad range of 16 semantic types in the input text. It is a reimplementation of Lample (2016) and uses a bi-LSTM with a CRF layer, character embeddings and ELMo embeddings"). The Model Usage tab from the [AllenNLP NER demo page](https://demo.allennlp.org/named-entity-recognition/fine-grained-ner) shows how to proceed. See also this [tutorial](https://docs.allennlp.org/v1.0.0rc3/tutorials/getting_started/using_pretrained_models/).
 
@@ -209,7 +215,8 @@ A basic Python script ([AllenNLP](https://github.com/CENL-Network-Group-AI/Recip
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [resource](https://www.depends-on-the-definition.com/named-entity-recognition-with-bert/) shows how one can fine-tune the BERT model to perform named entity recognition 
 
-See also how a language model for [Swedish](https://github.com/Kungbib/swedish-bert-models) is first built and then used for classical NLP task like POS tagging and named entity recognition.
+See also how a language model for [Swedish](https://github.com/Kungbib/swedish-bert-models) is first built and then used for classical NLP task like POS tagging and named entity recognition. A [NER demo for Swedish](https://huggingface.co/KB/bert-base-swedish-cased-ner) is available.
+
 
 
 
