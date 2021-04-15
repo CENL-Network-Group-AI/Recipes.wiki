@@ -222,6 +222,7 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
   - [Resources for named entities](https://damien.nouvels.net/resourcesen/) (datasets and more) and the [related paper](https://www.aclweb.org/anthology/L16-1534/)
   - [Datasets](https://github.com/juand-r/entity-recognition-datasets)
   - [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) (or the [CEUR extended version](https://infoscience.epfl.ch/record/281054)) evaluation campaign for English, German and French languages. Noisy OCR has a strong impact on performances.
+  - [NLP-progress](http://nlpprogress.com/english/named_entity_recognition.html): a repository to track the progress in NER
   - [BIO tagging scheme](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
 - Conditional Random Fields:
   - Introduction to CRF: [EN](https://arxiv.org/abs/1011.4088); [FR](http://clement.chatelain.free.fr/docs/crf.pdf)
@@ -244,6 +245,4 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
   - [The European Holocaust Research Infrastructure project](https://blog.ehri-project.eu/2018/08/27/named-entity-recognition/) (EHRI)
 - Anonymization/pseudonimisation:
   - [Pseudonymisation des décisions du Conseil d'État (FR)](https://guides.etalab.gouv.fr/pseudonymisation/en-pratique/)
-
-
 
