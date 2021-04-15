@@ -62,9 +62,9 @@ These out-of-the-box systems have the advantage of being immediately operational
 
 ### Rule-based systems (linguistic grammar-based techniques)
 
-Handwritten rule-based systems are the first approach used for NER. Rules are generally expressed as regular expressions which combine morphological clues (like uppercase), lexical clues (names, titles) and contextual (local grammar) clues.
+Rule-based systems are the first approach used for NER. Manually-crafted rules are generally expressed as regular expressions which combine morphological clues (like uppercase), lexical clues (names, titles) and contextual (local grammar) clues.
 
-Then the input text needs to traverse a finite-state automaton. When the automaton strikes a matching rule, it leads to the action part of the rule for constructing the named entity annotation.
+Then the input text needs to traverse a finite-state automaton (their execution is fully “automatic” but they need manually-crafted rules). When the automaton strikes a matching rule, it leads to the action part of the rule for constructing the named entity annotation.
 
 Some NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
 - [GATE](https://gate.ac.uk/) (graphical interface and Java API),
@@ -75,7 +75,9 @@ Some NER platforms like GATE, OpenNLP, SpaCy etc. support rule-based NER:
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) The impresso NER tutorial includes a hand-on session on a [rule-based](https://github.com/impresso/named-entity-tutorial-dh2019/blob/master/notebooks/1_Rule-based-NER.ipynb) system and its gazetteers component.
  
-_Pro/Cons_:  Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...), which can be very time consuming. These resources are used for development and evaluation. *Developer is in control of the overall annotation pipeline.*
+_Pro/Cons_:  
+- Developers and linguists create language-specific and domain-specific linguistic resources (gazetteers, set of rules...), which can be very time consuming. These resources are used for development and evaluation. 
+- Developer is in control of the overall annotation pipeline and 
 
 
 ### Machine learning (statistical models)
@@ -86,7 +88,9 @@ Statistical model can then learns from these annotated data.
 Data is used for training, development and evaluation, and developer only specifies features,
 statistical model, and learning algorithm.
 
-**Machine learning Pro/Cons**: Tools are language-independent and the annotation task does not require skilled linguists. But statistical NER typically requires a large amount of manually annotated training data. *Annotated data is in control*.
+_Pro/Cons_: 
+- Tools are language-independent and the annotation task does not require skilled linguists. 
+- But statistical NER typically requires a large amount of manually annotated training data (annotated data is in control).
 
 The next sections introduce various machine learning-based NER. 
  
@@ -98,7 +102,7 @@ Conditional random field (CRF) are a class of statistical modeling method used f
 
 ![Stanford NER](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/stanford.png)
 
-Stanford NER has been used for applying NER to heritage newspapers during the [Europeana Newspapers project](https://www.ifla.org/files/assets/newspapers/Geneva_2014/s6-neudecker_faber_wilms-en.pdf). Annotated datasets (IOB format) for a variety of languages can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A model for French, trained on 200 chunks of 1,000 words each extracted from newspapers (1870-1945) is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers). A classical beginning-inside outside (BIO) encoding format is used to distinguish multiple adjacent instances
+Stanford NER has been used for applying NER to heritage newspapers during the [Europeana Newspapers project](https://www.ifla.org/files/assets/newspapers/Geneva_2014/s6-neudecker_faber_wilms-en.pdf). Annotated datasets (BIO tagging scheme) for a variety of languages can be downloaded from the project's [github](https://github.com/EuropeanaNewspapers/ner-corpora). A model for French, trained on 200 chunks of 1,000 words each extracted from newspapers (1870-1945) is available on [api.bnf.fr](https://api.bnf.fr/fr/texte-de-presse-annote-en-entites-nommees-du-projet-europeana-newspapers). A classical beginning-inside outside (BIO) tagging scheme is used to distinguish multiple adjacent instances
 of the same type of named entity and a named entity spanning multiple words. After downloading the EN-Stanford.zip archive, open a terminal and launch the Java annotator:
 
 ```sh
@@ -216,7 +220,7 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
 - A serie of blog posts on [practical NER](https://www.depends-on-the-definition.com/tags/named-entity-recognition/)
 - [Resources for named entities](https://damien.nouvels.net/resourcesen/) (datasets and more)
 - [Datasets](https://github.com/juand-r/entity-recognition-datasets)
-- [IOB format](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
+- [BIO tagging scheme](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
 - Conditional Random Fields:
   - Introduction to CRF: [EN](https://arxiv.org/abs/1011.4088); [FR](http://clement.chatelain.free.fr/docs/crf.pdf)
   - Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. [Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling](http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf). Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. 
