@@ -1,6 +1,6 @@
 # Named Entity Recognition ![Statut](https://img.shields.io/badge/-on_going-yellow)
 
-*Locate and classify named entities mentioned in unstructured text into pre-defined categories (person names, organizations, locations, time expressions, quantities, etc.* 
+*Locate and classify named entities mentioned in unstructured text into pre-defined categories (person names, organizations, locations, time expressions, quantities, etc.)* 
 
 **Keywords**: NER
 
