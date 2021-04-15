@@ -219,25 +219,21 @@ See also how a language model for [Swedish](https://github.com/Kungbib/swedish-b
   - (extensive) NER tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
 
 - Resources on NER
- - A serie of blog posts on [practical NER](https://www.depends-on-the-definition.com/tags/named-entity-recognition/)
- - [Resources for named entities](https://damien.nouvels.net/resourcesen/) (datasets and more) and the [related paper](https://www.aclweb.org/anthology/L16-1534/)
- - [Datasets](https://github.com/juand-r/entity-recognition-datasets)
- - [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) (or the [CEUR extended version](https://infoscience.epfl.ch/record/281054)) evaluation campaign for English, German and French languages. Noisy OCR has a strong impact on performances.
-
-- [BIO tagging scheme](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
-
+  - A serie of blog posts on [practical NER](https://www.depends-on-the-definition.com/tags/named-entity-recognition/)
+  - [Resources for named entities](https://damien.nouvels.net/resourcesen/) (datasets and more) and the [related paper](https://www.aclweb.org/anthology/L16-1534/)
+  - [Datasets](https://github.com/juand-r/entity-recognition-datasets)
+  - [CLEF HIPE 2020: Named Entity Recognition and Linking on Historical Newspapers](https://link.springer.com/chapter/10.1007/978-3-030-58219-7_21) (or the [CEUR extended version](https://infoscience.epfl.ch/record/281054)) evaluation campaign for English, German and French languages. Noisy OCR has a strong impact on performances.
+  - [BIO tagging scheme](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)) for labelling text
 - Conditional Random Fields:
   - Introduction to CRF: [EN](https://arxiv.org/abs/1011.4088); [FR](http://clement.chatelain.free.fr/docs/crf.pdf)
   - Stanford NER: Jenny Rose Finkel, Trond Grenager, and Christopher Manning. 2005. [Incorporating Non-local Information into Information Extraction Systems by Gibbs Sampling](http://nlp.stanford.edu/~manning/papers/gibbscrf3.pdf). Proceedings of the 43nd Annual Meeting of the Association for Computational Linguistics (ACL 2005), pp. 363-370. 
   - [CRF-NER with Python](https://www.depends-on-the-definition.com/named-entity-recognition-conditional-random-fields-python/)
-
 - word2vec:
   - [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/abs/1301.3781) by Mikolov et. al
   - [Sequence Models in Machine Learning Course](https://www.coursera.org/learn/nlp-sequence-models), Andrew Ng, on Coursera
-
 - Neural Networks
- - [Explaining Recurrent Neural Networks(https://www.bouvet.no/bouvet-deler/explaining-recurrent-neural-networks)
- -  [Speech and Language Processing, Dan Jurafsky and James H. Martin](https://web.stanford.edu/~jurafsky/slp3/), Chapter 9
+  - [Explaining Recurrent Neural Networks(https://www.bouvet.no/bouvet-deler/explaining-recurrent-neural-networks)
+  -  [Speech and Language Processing, Dan Jurafsky and James H. Martin](https://web.stanford.edu/~jurafsky/slp3/), Chapter 9
 
 
 ## Implementations 
