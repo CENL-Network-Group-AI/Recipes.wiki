@@ -213,13 +213,15 @@ A basic Python script ([AllenNLP](https://github.com/CENL-Network-Group-AI/Recip
 >python3 AllenNLP-NER.py
 ```
 
-![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [resource](https://www.depends-on-the-definition.com/named-entity-recognition-with-bert/) shows how one can fine-tune the BERT model to perform named entity recognition 
+![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png) This [resource](https://www.depends-on-the-definition.com/named-entity-recognition-with-bert/) shows how one can fine-tune the BERT model to perform named entity recognition. 
 
 See also how a language model for [Swedish](https://github.com/Kungbib/swedish-bert-models) is first built and then used for classical NLP task like POS tagging and named entity recognition. 
 
 ![Hands-on](https://github.com/CENL-Network-Group-AI/Recipes/blob/master/images/hands-on.png)  A [Hugging Face NER demo for Swedish](https://huggingface.co/KB/bert-base-swedish-cased-ner) is available.
 
-
+_Pro/Cons_:
+- The best performances
+- Training a transformer model is computationally intensive
 
 
 ## Other resources 
