@@ -23,9 +23,8 @@ The recipes are classified by technical domain, and for each recipe, classical u
 ### Recipe #4: [Language models](https://github.com/CENL-Network-Group-AI/Recipes/wiki/BERT-LanguageModels)
 - creation and use of language models for NLP tasks 
 
-### Recipe #5: OCR Post-correction 
+### Recipe #5: [OCR Post-correction](https://github.com/natliblux/nautilusocr)
 - correction of ocerized collections
-- on the fly correction of OCR
 
 ***
 
