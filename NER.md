@@ -40,9 +40,9 @@ Real world applications of NER in libraries are:
 
 ## Tutorial
 
-Recognition and categorisation of named entities make use of morphological, lexical or contextual features through rules, gazetters and other linguistic resources. In real-life systems, these kind of clues are never totally reliable (in particular for ocerised text) and statistical models are needed.
+Recognition and categorisation of named entities make use of morphological, lexical or contextual features through rules, gazetters and other linguistic resources. In real-life systems, these kind of clues are never totally reliable (in particular for historical materials) and statistical models are needed.
 
-The following sections expose a variety of approaches and techniques for NER.
+The following sections expose a variety of approaches and techniques for NER. This [survey](https://arxiv.org/abs/2109.11406) is a recent resource that is highly recommended reading.
 
 ### Introduction
 
@@ -225,6 +225,8 @@ _Pro/Cons_:
 
 
 ## Other resources 
+- [Named Entity Recognition and Classification on Historical Documents: A Survey](https://arxiv.org/abs/2109.11406),
+Maud Ehrmann, Ahmed Hamdi, Elvys Linhares Pontes, Matteo Romanello, Antoine Doucet
 - impresso project:
   - post blog: [Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)
   - (extensive) NER tutorial: [Named Entity Processing for Digital Humanities tutorial, DH2019 conference](https://github.com/impresso/named-entity-tutorial-dh2019)
