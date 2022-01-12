@@ -28,3 +28,4 @@ This [github](https://github.com/altomator/Introduction_to_Deep_Learning-2-Face_
 ## Other resources
 
 - [Facial Recognition, Libraries, and Intellectual Freedom](https://blogs.ifla.org/faife/2019/08/19/facial-recognition-libraries-and-intellectual-freedom)
+- [FAME project: facial recognition as a tool for metadata creation](https://meemoo.be/en/projects/fame-facial-recognition-as-a-tool-for-metadata-creation)
